@@ -320,6 +320,7 @@
         },
         "defaultWhatsAppCMB": [],
         "defaultTelegram": [],
+        "defaultTelegramSilent": false,
         "defaultPushover": [],
         "deleteAlarmsByDisable": false,
         "hornLevel": "alarm",

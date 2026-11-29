@@ -544,6 +544,7 @@ export class EditState extends Component<EditStateProps, EditStateState> {
             settings.whatsAppCMB = custom.whatsAppCMB || [];
             settings.pushover = custom.pushover || [];
             settings.telegram = custom.telegram || [];
+            settings.telegramSilent = !!custom.telegramSilent;
             settings.changesOnly = custom.changesOnly;
             settings.message = custom.message;
 
@@ -843,6 +844,9 @@ export class EditState extends Component<EditStateProps, EditStateState> {
         }
         if (settings.telegram?.length && !settings.defaultMessengers) {
             curSettings.telegram = settings.telegram;
+            if (settings.telegramSilent) {
+                curSettings.telegramSilent = true;
+            }
         }
         if (settings.whatsAppCMB?.length && !settings.defaultMessengers) {
             curSettings.whatsAppCMB = settings.whatsAppCMB;
@@ -1726,6 +1730,18 @@ export class EditState extends Component<EditStateProps, EditStateState> {
                             socket={this.props.socket}
                         />
                     )}
+                    {!this.state.settings.defaultMessengers && this.state.settings.telegram?.length ? (
+                        <FormControlLabel
+                            disabled={this.props.reading}
+                            control={
+                                <Checkbox
+                                    checked={!!this.state.settings.telegramSilent}
+                                    onChange={e => this.setSettings('telegramSilent', e.target.checked)}
+                                />
+                            }
+                            label={I18n.t('Send telegram silently')}
+                        />
+                    ) : null}
                     {narrowWidth && !this.state.settings.defaultMessengers && <br />}
                     {this.state.settings.defaultMessengers ? null : (
                         <MessengerSelect

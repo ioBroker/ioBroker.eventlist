@@ -76,6 +76,8 @@ export interface EventListAdapterConfig {
     };
     defaultWhatsAppCMB: string[];
     defaultTelegram: string[];
+    /** Send telegram messages of the default messengers without notification sound */
+    defaultTelegramSilent?: boolean;
     defaultPushover: string[];
     deleteAlarmsByDisable: boolean;
     /** From which level on the horn sounds. Empty switches it off. */

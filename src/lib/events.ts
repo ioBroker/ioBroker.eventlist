@@ -26,6 +26,8 @@ export interface StateSettings {
     messagesOnly?: boolean;
     whatsAppCMB?: string[];
     telegram?: string[];
+    /** Send telegram messages without notification sound */
+    telegramSilent?: boolean;
     pushover?: string[];
     states?: Array<{
         val: string;

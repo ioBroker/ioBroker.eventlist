@@ -40,6 +40,11 @@ Additionally, the messages to messengers could be sent only if the alarm mode is
 Use case:
 - E.g., door sensor can send the messages only if nobody is home. Else the events about door opening will be only collected in the event list.  
 
+## Messengers
+The events of a state can be sent to Telegram, WhatsApp-CMB and Pushover, either to the default messengers of the instance settings or to own instances of the state.
+
+With `Send telegram silently` the Telegram messages arrive without a notification sound (`disable_notification` of the telegram adapter). The option exists for the default messengers in the instance settings and for every state that has its own Telegram instances.
+
 ## Messages
 Beside the event list, which logs what happened, the adapter keeps a list of what is *standing*: a
 message comes when a condition becomes true, it goes when the condition becomes false, and it leaves
@@ -527,6 +532,7 @@ The generated report will be stored for instance 0 in `eventlist/report.pdf`, bu
 * (@GermanBluefox) Translated the whole GUI into all eleven languages, the words of the messages included
 * (@GermanBluefox) Fixed: a click into the first rows of the event list opened the dialog of a toolbar button instead of selecting the row. The text of the button had a line box of 336 pixels and hung invisibly over the table
 * (@GermanBluefox) Fixed the alarm mode, that was switched off by every restart
+* (GermanBluefox) Added the option `Send telegram silently` to send Telegram messages without notification sound (#230)
 
 ### 3.0.0 (2026-09-04)
 * (@GermanBluefox) Updated packages
