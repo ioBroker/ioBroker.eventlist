@@ -86,6 +86,8 @@ export type EventListNative = {
     pdfSettings: PdfSettings;
     defaultWhatsAppCMB: string[];
     defaultTelegram: string[];
+    /** Send telegram messages of the default messengers without notification sound */
+    defaultTelegramSilent?: boolean;
     defaultPushover: string[];
     deleteAlarmsByDisable: boolean;
     /** From which level on the horn sounds. Empty switches it off. */
@@ -310,6 +312,8 @@ export type StoredStateSettings = {
     messagesOnly?: boolean;
     pushover?: string[];
     telegram?: string[];
+    /** Send telegram messages without notification sound */
+    telegramSilent?: boolean;
     whatsAppCMB?: string[];
     states?: StoredStateValueSettings[];
     message?: MessageSettings;
@@ -323,6 +327,8 @@ export type EditStateSettings = {
     whatsAppCMB: string[];
     pushover: string[];
     telegram: string[];
+    /** Send telegram messages without notification sound */
+    telegramSilent?: boolean;
     event: string;
     /** Use the default event text */
     eventDefault?: boolean;

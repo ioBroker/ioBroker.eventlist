@@ -495,6 +495,19 @@ class Options extends Component<OptionsProps, OptionsState> {
                                 onChange={values => this.props.onChange('defaultTelegram', values)}
                                 socket={this.props.socket}
                             />
+                            {this.props.native.defaultTelegram?.length ? (
+                                <FormControlLabel
+                                    control={
+                                        <Checkbox
+                                            checked={!!this.props.native.defaultTelegramSilent}
+                                            onChange={e =>
+                                                this.props.onChange('defaultTelegramSilent', e.target.checked)
+                                            }
+                                        />
+                                    }
+                                    label={I18n.t('Send telegram silently')}
+                                />
+                            ) : null}
                             {narrowWidth && <br />}
                             <MessengerSelect
                                 label={I18n.t('WhatsApp-CMB')}
