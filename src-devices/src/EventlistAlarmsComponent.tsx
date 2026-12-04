@@ -47,7 +47,6 @@ const Icon = AdapterReact.Icon as typeof IconType;
 
 type MessageLevel = 'fatal' | 'alarm' | 'warning' | 'info';
 
-/** Colour of a level, the same one the adapter uses */
 /**
  * The exact time behind a relative one like `5 minutes ago`, for the tooltip of a cell
  *
@@ -57,12 +56,72 @@ function exactTime(ts: number | undefined): string | undefined {
     return ts ? new Date(ts).toLocaleString() : undefined;
 }
 
+/** Colour of a level, the same one the adapter uses */
 const LEVEL_COLORS: Record<MessageLevel, string> = {
     fatal: '#B3122B',
     alarm: '#D9601A',
     warning: '#E0A800',
     info: '#4A7FA5',
 };
+
+/**
+ * An alarm nobody has acknowledged: its chip flashes between filled and framed, as in a control room. The text stays
+ * readable in both phases, the colour comes from `--iob-evl-chip`. Who asked the system for less motion gets a white
+ * frame inside the chip instead. The same look as `<iob-eventlist-alarms>` and the vis-2 widget.
+ */
+const UNACK_CSS = `
+.iob-evl-unack {
+    box-shadow: inset 0 0 0 1.5px var(--iob-evl-chip);
+    animation: iob-evl-unack 1s steps(1, end) infinite;
+}
+@keyframes iob-evl-unack {
+    50% {
+        background-color: transparent;
+        color: var(--iob-evl-chip);
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .iob-evl-unack {
+        animation: none;
+        box-shadow: inset 0 0 0 2px var(--iob-evl-chip), inset 0 0 0 3px #fff;
+    }
+}
+`;
+
+/**
+ * Puts a flashing chip in step with the others. A CSS animation counts from the moment its element appears, so an
+ * alarm that comes later would flash out of phase; started at the origin of the document's timeline, all are in step.
+ *
+ * @param element the chip, null when React lets it go
+ */
+function inStep(element: HTMLElement | null): void {
+    element?.getAnimations().forEach(animation => {
+        animation.startTime = 0;
+    });
+}
+
+/**
+ * What makes the chip of an alarm flash while it waits for its acknowledgement. The chip takes in addition
+ * `key={unacknowledged ? 'unack' : 'ack'}`: a new element when it waits again, as only an element that appears is
+ * put in step.
+ *
+ * @param color the colour of the level or of the alarm class
+ * @param unacknowledged it waits for its acknowledgement
+ */
+function unackChip(
+    color: string,
+    unacknowledged: boolean,
+): {
+    ref: ((element: HTMLElement | null) => void) | undefined;
+    className: string | undefined;
+    style: React.CSSProperties;
+} {
+    return {
+        ref: unacknowledged ? inStep : undefined,
+        className: unacknowledged ? 'iob-evl-unack' : undefined,
+        style: { '--iob-evl-chip': color } as React.CSSProperties,
+    };
+}
 
 /** One standing message, as the adapter writes it into `messages.list` */
 interface FormattedMessage {
@@ -453,7 +512,10 @@ export class EventlistAlarmsComponent extends WidgetGeneric<EventlistAlarmsState
 
                 {message ? (
                     <>
+                        <style>{UNACK_CSS}</style>
                         <Box
+                            key={message.ackable ? 'unack' : 'ack'}
+                            {...unackChip(color || LEVEL_COLORS[message.level], message.ackable)}
                             sx={{
                                 backgroundColor: color,
                                 color: '#FFF',
@@ -538,60 +600,70 @@ export class EventlistAlarmsComponent extends WidgetGeneric<EventlistAlarmsState
         }
 
         return (
-            <Box
-                component="table"
-                sx={{ width: '100%', borderCollapse: 'collapse' }}
-            >
-                <thead>
-                    <tr>
-                        <th style={headerCell}>{I18n.t('evl_level')}</th>
-                        <th style={{ ...headerCell, whiteSpace: 'nowrap' }}>{I18n.t('evl_state')}</th>
-                        <th style={headerCell}>{I18n.t('evl_message')}</th>
-                        {showValue ? <th style={headerCell}>{I18n.t('evl_value')}</th> : null}
-                    </tr>
-                </thead>
-                <tbody>
-                    {messages.map(message => (
-                        <tr
-                            key={message.id}
-                            style={{
-                                opacity: message.active ? 1 : 0.6,
-                                fontWeight: message.ackable ? 700 : undefined,
-                                cursor: allowAck && message.ackable ? 'pointer' : undefined,
-                            }}
-                            title={allowAck && message.ackable ? I18n.t('evl_tooltip_ack') : undefined}
-                            onClick={() => this.acknowledge(message)}
-                        >
-                            <td style={cell}>
-                                <span
-                                    style={{
-                                        backgroundColor: message.color || LEVEL_COLORS[message.level],
-                                        color: '#FFF',
-                                        borderRadius: 4,
-                                        padding: '1px 6px',
-                                        fontWeight: 700,
-                                        fontSize: '0.75em',
-                                        whiteSpace: 'nowrap',
-                                    }}
-                                >
-                                    {(message.alarmName || I18n.t(`evl_level_${message.level}`)).toUpperCase()}
-                                </span>
-                            </td>
-                            <td style={{ ...cell, fontFamily: 'monospace', fontWeight: 700 }}>{message.state}</td>
-                            <td style={{ ...cell, color: message.color || LEVEL_COLORS[message.level] }}>
-                                {message.text}
-                            </td>
-                            {showValue ? (
-                                <td style={cell}>
-                                    {message.val === undefined || message.val === null
-                                        ? ''
-                                        : `${message.val.toString()}${message.unit || ''}`}
-                                </td>
-                            ) : null}
+            <>
+                {/* the dialog is a portal of its own: it brings the flashing along */}
+                <style>{UNACK_CSS}</style>
+                <Box
+                    component="table"
+                    sx={{ width: '100%', borderCollapse: 'collapse' }}
+                >
+                    <thead>
+                        <tr>
+                            <th style={headerCell}>{I18n.t('evl_level')}</th>
+                            <th style={{ ...headerCell, whiteSpace: 'nowrap' }}>{I18n.t('evl_state')}</th>
+                            <th style={headerCell}>{I18n.t('evl_message')}</th>
+                            {showValue ? <th style={headerCell}>{I18n.t('evl_value')}</th> : null}
                         </tr>
-                    ))}
-                </tbody>
-            </Box>
+                    </thead>
+                    <tbody>
+                        {messages.map(message => (
+                            <tr
+                                key={message.id}
+                                style={{
+                                    opacity: message.active ? 1 : 0.6,
+                                    fontWeight: message.ackable ? 700 : undefined,
+                                    cursor: allowAck && message.ackable ? 'pointer' : undefined,
+                                }}
+                                title={allowAck && message.ackable ? I18n.t('evl_tooltip_ack') : undefined}
+                                onClick={() => this.acknowledge(message)}
+                            >
+                                <td style={cell}>
+                                    <span
+                                        key={message.ackable ? 'unack' : 'ack'}
+                                        ref={message.ackable ? inStep : undefined}
+                                        className={message.ackable ? 'iob-evl-unack' : undefined}
+                                        style={
+                                            {
+                                                '--iob-evl-chip': message.color || LEVEL_COLORS[message.level],
+                                                backgroundColor: message.color || LEVEL_COLORS[message.level],
+                                                color: '#FFF',
+                                                borderRadius: 4,
+                                                padding: '1px 6px',
+                                                fontWeight: 700,
+                                                fontSize: '0.75em',
+                                                whiteSpace: 'nowrap',
+                                            } as React.CSSProperties
+                                        }
+                                    >
+                                        {(message.alarmName || I18n.t(`evl_level_${message.level}`)).toUpperCase()}
+                                    </span>
+                                </td>
+                                <td style={{ ...cell, fontFamily: 'monospace', fontWeight: 700 }}>{message.state}</td>
+                                <td style={{ ...cell, color: message.color || LEVEL_COLORS[message.level] }}>
+                                    {message.text}
+                                </td>
+                                {showValue ? (
+                                    <td style={cell}>
+                                        {message.val === undefined || message.val === null
+                                            ? ''
+                                            : `${message.val.toString()}${message.unit || ''}`}
+                                    </td>
+                                ) : null}
+                            </tr>
+                        ))}
+                    </tbody>
+                </Box>
+            </>
         );
     }
 

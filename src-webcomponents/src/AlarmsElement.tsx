@@ -48,7 +48,7 @@ import type { ComponentWord } from './words';
 /** The words of this element */
 type AlarmsWord = Word<ComponentWord<'eventlist-alarms'>>;
 import { ALARMS_STYLES } from './styles';
-import { AlarmsPanel, Hint, OkIcon, Tile, type AlarmsView } from './views';
+import { AlarmsPanel, Hint, LevelChip, OkIcon, Tile, type AlarmsView } from './views';
 
 /** The byte order mark: in front of the CSV, so that a spreadsheet reads the umlauts */
 const BOM = String.fromCharCode(0xfeff);
@@ -315,12 +315,12 @@ class EventlistAlarms extends IobWebComponent<AlarmsSettings> {
                 {settings.name ? <div className="name">{settings.name}</div> : null}
                 {worst ? (
                     <>
-                        <span
-                            className="chip"
-                            style={{ backgroundColor: color }}
+                        <LevelChip
+                            color={getMessageColor(worst)}
+                            unacknowledged={worst.ackable}
                         >
                             {getLevelText(worst, word)}
-                        </span>
+                        </LevelChip>
                         <div
                             className="text"
                             style={{ color }}

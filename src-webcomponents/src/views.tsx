@@ -26,6 +26,48 @@ const OK_PATH =
     'M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2m-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8z';
 
 /**
+ * Puts a flashing chip in step with the others. A CSS animation counts from the moment its element appears, so an
+ * alarm that comes later would flash out of phase; started at the origin of the document's timeline, all are in step.
+ *
+ * @param element the chip, null when React lets it go
+ */
+function inStep(element: HTMLElement | null): void {
+    element?.getAnimations().forEach(animation => {
+        animation.startTime = 0;
+    });
+}
+
+/**
+ * The coloured level of an alarm. One that waits for its acknowledgement flashes (`.chip.unack` in `styles.ts`).
+ *
+ * @param props the colour, the text and whether it waits
+ * @param props.color the colour of the level or of the alarm class
+ * @param props.unacknowledged it waits for its acknowledgement
+ * @param props.children the name of the level
+ */
+export function LevelChip({
+    color,
+    unacknowledged,
+    children,
+}: {
+    color: string;
+    unacknowledged?: boolean;
+    children: ReactNode;
+}): JSX.Element {
+    return (
+        <span
+            // a new element when it waits again: only an element that appears is put in step
+            key={unacknowledged ? 'unack' : 'ack'}
+            ref={unacknowledged ? inStep : undefined}
+            className={unacknowledged ? 'chip unack' : 'chip'}
+            style={{ backgroundColor: color, '--chip-color': color } as CSSProperties}
+        >
+            {children}
+        </span>
+    );
+}
+
+/**
  * A hint instead of the content: a setting is missing or names nothing of the eventlist adapter
  *
  * @param props the text and whether the host is in edit mode
@@ -178,12 +220,12 @@ export function MessageTable({
                             onClick={ackable ? () => onAck(message) : undefined}
                         >
                             <td>
-                                <span
-                                    className="chip"
-                                    style={{ backgroundColor: color }}
+                                <LevelChip
+                                    color={color}
+                                    unacknowledged={message.ackable}
                                 >
                                     {getLevelText(message, word)}
-                                </span>
+                                </LevelChip>
                             </td>
                             <td className="m code">{message.state}</td>
                             {columns.since ? (

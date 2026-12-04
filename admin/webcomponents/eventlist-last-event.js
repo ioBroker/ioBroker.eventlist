@@ -171,6 +171,27 @@ tbody tr:nth-child(even) {
     white-space: nowrap;
     vertical-align: middle;
 }
+/* an alarm nobody has acknowledged: the chip flashes between filled and framed, as in a control room;
+   the text stays readable in both phases, and the colour comes from --chip-color */
+.chip.unack {
+    box-shadow: inset 0 0 0 1.5px var(--chip-color);
+    animation: chip-unack 1s steps(1, end) infinite;
+}
+@keyframes chip-unack {
+    50% {
+        background-color: transparent;
+        color: var(--chip-color);
+    }
+}
+/* who asked the system for less motion gets a white frame inside the chip instead */
+@media (prefers-reduced-motion: reduce) {
+    .chip.unack {
+        animation: none;
+        box-shadow:
+            inset 0 0 0 2px var(--chip-color),
+            inset 0 0 0 3px #fff;
+    }
+}
 .code {
     font-family: monospace;
     font-weight: 700;

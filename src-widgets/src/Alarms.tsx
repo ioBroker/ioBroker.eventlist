@@ -62,6 +62,42 @@ interface AlarmsState extends VisRxWidgetState {
     archived: AlarmCycle[] | null;
 }
 
+/**
+ * An alarm nobody has acknowledged: its chip flashes between filled and framed, as in a control room. The text stays
+ * readable in both phases, the colour comes from `--iob-evl-chip`. Who asked the system for less motion gets a white
+ * frame inside the chip instead. The same look as `<iob-eventlist-alarms>` and the widget of the device manager.
+ */
+const UNACK_CSS = `
+.iob-evl-unack {
+    box-shadow: inset 0 0 0 1.5px var(--iob-evl-chip);
+    animation: iob-evl-unack 1s steps(1, end) infinite;
+}
+@keyframes iob-evl-unack {
+    50% {
+        background-color: transparent;
+        color: var(--iob-evl-chip);
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .iob-evl-unack {
+        animation: none;
+        box-shadow: inset 0 0 0 2px var(--iob-evl-chip), inset 0 0 0 3px #fff;
+    }
+}
+`;
+
+/**
+ * Puts a flashing chip in step with the others. A CSS animation counts from the moment its element appears, so an
+ * alarm that comes later would flash out of phase; started at the origin of the document's timeline, all are in step.
+ *
+ * @param element the chip, null when React lets it go
+ */
+function inStep(element: HTMLElement | null): void {
+    element?.getAnimations().forEach(animation => {
+        animation.startTime = 0;
+    });
+}
+
 const styles: Record<string, CSSProperties> = {
     root: {
         width: '100%',
@@ -595,92 +631,106 @@ export default class Alarms extends Generic<AlarmsRxData, AlarmsState> {
         }
 
         return (
-            <table style={styles.table}>
-                <thead>
-                    <tr style={defaultStyle ? DEFAULT_STYLE.header : undefined}>
-                        <th style={{ ...styles.cell, width: 110, textAlign: 'left' }}>{Generic.t('header_level')}</th>
-                        <th style={{ ...styles.cell, width: 40 }}>{Generic.t('header_state')}</th>
-                        {showSince ? (
-                            <th style={{ ...styles.cell, width: 90, textAlign: 'right' }}>
-                                {Generic.t('header_since')}
+            <>
+                <style>{UNACK_CSS}</style>
+                <table style={styles.table}>
+                    <thead>
+                        <tr style={defaultStyle ? DEFAULT_STYLE.header : undefined}>
+                            <th style={{ ...styles.cell, width: 110, textAlign: 'left' }}>
+                                {Generic.t('header_level')}
                             </th>
-                        ) : null}
-                        <th style={{ ...styles.cell, textAlign: 'left' }}>{Generic.t('header_message')}</th>
-                        {showMessageValue ? (
-                            <th style={{ ...styles.cell, width: 90, textAlign: 'right' }}>
-                                {Generic.t('header_value')}
-                            </th>
-                        ) : null}
-                        {showCount ? (
-                            <th style={{ ...styles.cell, width: 50, textAlign: 'right' }}>
-                                {Generic.t('header_count')}
-                            </th>
-                        ) : null}
-                        {showGroup ? (
-                            <th style={{ ...styles.cell, width: 90, textAlign: 'left' }}>
-                                {Generic.t('header_group')}
-                            </th>
-                        ) : null}
-                    </tr>
-                </thead>
-                <tbody>
-                    {messages.map((message, index) => (
-                        <tr
-                            key={message.id}
-                            style={{
-                                ...this.getRowStyle(index),
-                                ...(message.ackable && this.state.rxData.allowAck ? styles.ackable : undefined),
-                                // what nobody has seen yet catches the eye, what has gone may fade
-                                fontWeight: message.ackable ? 'bold' : undefined,
-                                opacity: message.active ? 1 : 0.6,
-                            }}
-                            title={message.ackable && this.state.rxData.allowAck ? Generic.t('tooltip_ack') : undefined}
-                            onClick={() => this.acknowledge(message)}
-                        >
-                            <td style={styles.cell}>
-                                <span
-                                    style={{
-                                        ...styles.levelChip,
-                                        backgroundColor: message.color || LEVEL_COLORS[message.level],
-                                    }}
-                                >
-                                    {(message.alarmName || Generic.t(`level_${message.level}`)).toUpperCase()}
-                                </span>
-                            </td>
-                            <td style={{ ...styles.cell, ...styles.stateCode, textAlign: 'center' }}>
-                                {message.state}
-                            </td>
+                            <th style={{ ...styles.cell, width: 40 }}>{Generic.t('header_state')}</th>
                             {showSince ? (
-                                <td
-                                    style={{ ...styles.cell, textAlign: 'right' }}
-                                    title={exactTime(message.ts)}
-                                >
-                                    {ageText(Date.now() - message.ts, word => Generic.t(word))}
-                                </td>
+                                <th style={{ ...styles.cell, width: 90, textAlign: 'right' }}>
+                                    {Generic.t('header_since')}
+                                </th>
                             ) : null}
-                            <td
-                                style={{ ...styles.cell, color: message.color || LEVEL_COLORS[message.level] }}
-                                title={message.text}
-                            >
-                                {message.text}
-                            </td>
+                            <th style={{ ...styles.cell, textAlign: 'left' }}>{Generic.t('header_message')}</th>
                             {showMessageValue ? (
-                                <td style={{ ...styles.cell, textAlign: 'right' }}>
-                                    {message.val === undefined || message.val === null
-                                        ? ''
-                                        : `${message.val.toString()}${message.unit || ''}`}
-                                </td>
+                                <th style={{ ...styles.cell, width: 90, textAlign: 'right' }}>
+                                    {Generic.t('header_value')}
+                                </th>
                             ) : null}
                             {showCount ? (
-                                <td style={{ ...styles.cell, textAlign: 'right' }}>
-                                    {message.count > 1 ? message.count : ''}
-                                </td>
+                                <th style={{ ...styles.cell, width: 50, textAlign: 'right' }}>
+                                    {Generic.t('header_count')}
+                                </th>
                             ) : null}
-                            {showGroup ? <td style={styles.cell}>{message.group || ''}</td> : null}
+                            {showGroup ? (
+                                <th style={{ ...styles.cell, width: 90, textAlign: 'left' }}>
+                                    {Generic.t('header_group')}
+                                </th>
+                            ) : null}
                         </tr>
-                    ))}
-                </tbody>
-            </table>
+                    </thead>
+                    <tbody>
+                        {messages.map((message, index) => (
+                            <tr
+                                key={message.id}
+                                style={{
+                                    ...this.getRowStyle(index),
+                                    ...(message.ackable && this.state.rxData.allowAck ? styles.ackable : undefined),
+                                    // what nobody has seen yet catches the eye, what has gone may fade
+                                    fontWeight: message.ackable ? 'bold' : undefined,
+                                    opacity: message.active ? 1 : 0.6,
+                                }}
+                                title={
+                                    message.ackable && this.state.rxData.allowAck ? Generic.t('tooltip_ack') : undefined
+                                }
+                                onClick={() => this.acknowledge(message)}
+                            >
+                                <td style={styles.cell}>
+                                    <span
+                                        // a new element when it waits again: only an element that appears is put in step
+                                        key={message.ackable ? 'unack' : 'ack'}
+                                        ref={message.ackable ? inStep : undefined}
+                                        className={message.ackable ? 'iob-evl-unack' : undefined}
+                                        style={
+                                            {
+                                                ...styles.levelChip,
+                                                backgroundColor: message.color || LEVEL_COLORS[message.level],
+                                                '--iob-evl-chip': message.color || LEVEL_COLORS[message.level],
+                                            } as CSSProperties
+                                        }
+                                    >
+                                        {(message.alarmName || Generic.t(`level_${message.level}`)).toUpperCase()}
+                                    </span>
+                                </td>
+                                <td style={{ ...styles.cell, ...styles.stateCode, textAlign: 'center' }}>
+                                    {message.state}
+                                </td>
+                                {showSince ? (
+                                    <td
+                                        style={{ ...styles.cell, textAlign: 'right' }}
+                                        title={exactTime(message.ts)}
+                                    >
+                                        {ageText(Date.now() - message.ts, word => Generic.t(word))}
+                                    </td>
+                                ) : null}
+                                <td
+                                    style={{ ...styles.cell, color: message.color || LEVEL_COLORS[message.level] }}
+                                    title={message.text}
+                                >
+                                    {message.text}
+                                </td>
+                                {showMessageValue ? (
+                                    <td style={{ ...styles.cell, textAlign: 'right' }}>
+                                        {message.val === undefined || message.val === null
+                                            ? ''
+                                            : `${message.val.toString()}${message.unit || ''}`}
+                                    </td>
+                                ) : null}
+                                {showCount ? (
+                                    <td style={{ ...styles.cell, textAlign: 'right' }}>
+                                        {message.count > 1 ? message.count : ''}
+                                    </td>
+                                ) : null}
+                                {showGroup ? <td style={styles.cell}>{message.group || ''}</td> : null}
+                            </tr>
+                        ))}
+                    </tbody>
+                </table>
+            </>
         );
     }
 
