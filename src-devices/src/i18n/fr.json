@@ -51,5 +51,6 @@
     "evl_tooltip_journal_archive": "Lit aussi les fichiers mensuels de l'adaptateur, pour que le journal remonte plus loin que l'état",
     "evl_unacknowledged": "non acquittées",
     "evl_unacknowledged_count": "%s non acquittées",
-    "evl_value": "Valeur"
+    "evl_value": "Valeur",
+    "evl_warnings": "Avertissements"
 }

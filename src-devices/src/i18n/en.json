@@ -51,5 +51,6 @@
     "evl_tooltip_journal_archive": "Reads the monthly files of the adapter as well, so the journal reaches further back than the state does",
     "evl_unacknowledged": "unacknowledged",
     "evl_unacknowledged_count": "%s unacknowledged",
-    "evl_value": "Value"
+    "evl_value": "Value",
+    "evl_warnings": "Warnings"
 }

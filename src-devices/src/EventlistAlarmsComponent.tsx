@@ -871,6 +871,12 @@ export class EventlistAlarmsComponent extends WidgetGeneric<EventlistAlarmsState
                                     value: this.getMessages().filter(item => item.active).length,
                                     color: LEVEL_COLORS.alarm,
                                 },
+                                {
+                                    // as the tab of the admin counts them: what stands of the level warning
+                                    label: I18n.t('evl_warnings'),
+                                    value: this.getMessages().filter(item => item.level === 'warning').length,
+                                    color: LEVEL_COLORS.warning,
+                                },
                                 { label: I18n.t('evl_events'), value: this.getEvents().length, color: undefined },
                             ].map(cell => (
                                 <Box

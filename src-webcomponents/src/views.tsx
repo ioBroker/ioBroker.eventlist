@@ -310,8 +310,8 @@ export interface AlarmsView {
     eventColumns: EventColumns;
     /** The alarm cycles, newest first and cut; null: not shown */
     journal: AlarmCycle[] | null;
-    /** The counters above the lists; null: not shown */
-    summary: { unacknowledged: number; active: number; events: number } | null;
+    /** The counters above the lists, `warnings` are the standing alarms of the level warning; null: not shown */
+    summary: { unacknowledged: number; active: number; warnings: number; events: number } | null;
     /** Share of the height of the alarms when the events are shown too, in percent */
     ratio: number;
     titles: boolean;
@@ -364,6 +364,7 @@ export function AlarmsPanel({
                             color: LEVEL_COLORS.fatal,
                         },
                         { label: word('active'), value: view.summary.active, color: LEVEL_COLORS.alarm },
+                        { label: word('warnings'), value: view.summary.warnings, color: LEVEL_COLORS.warning },
                         { label: word('events'), value: view.summary.events, color: undefined },
                     ].map(cell => (
                         <span key={cell.label}>

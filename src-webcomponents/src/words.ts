@@ -76,6 +76,7 @@ export const ALARMS_PANEL_WORDS = [
     ...JOURNAL_TABLE_WORDS,
     'unacknowledged',
     'active',
+    'warnings',
     'events',
     'standing_messages',
     'alarm_journal',

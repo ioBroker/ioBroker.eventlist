@@ -548,6 +548,7 @@ The generated report will be stored for instance 0 in `eventlist/report.pdf`, bu
 * (@GermanBluefox) Added web components for Aura and other hosts (`common.webComponents`): `<iob-eventlist-events>`, `<iob-eventlist-last-event>`, `<iob-eventlist-alarms>` and `<iob-eventlist-pdf>`
 * (@GermanBluefox) Added the short form of the web component manifests (tag, name, icon, size) to `common.webComponents`, so that hosts like Aura can list the components before the adapter is installed; the build writes it with `iob-web-components sync-io-package`
 * (@GermanBluefox) An alarm that waits for its acknowledgement flashes its level, as in a control room: the chip changes every half second between filled and framed, all of them in step, in `<iob-eventlist-alarms>`, in the vis-2 widget and in the widget of the device manager. Who asked the system for less motion gets a frame inside the chip instead
+* (@GermanBluefox) The counter strip above the alarms says how many warnings stand as well, between `active` and `events`, in `<iob-eventlist-alarms>`, in the vis-2 widget and in the widget of the device manager - as the tab of the admin did already
 
 ### 3.0.0 (2026-09-04)
 * (@GermanBluefox) Updated packages

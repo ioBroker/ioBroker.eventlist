@@ -51,5 +51,6 @@
     "evl_tooltip_journal_archive": "Legge anche i file mensili dell'adattatore, così il giornale risale più indietro dello stato",
     "evl_unacknowledged": "non confermati",
     "evl_unacknowledged_count": "%s non confermati",
-    "evl_value": "Valore"
+    "evl_value": "Valore",
+    "evl_warnings": "Avvisi"
 }

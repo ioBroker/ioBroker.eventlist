@@ -241,6 +241,8 @@ class EventlistAlarms extends IobWebComponent<AlarmsSettings> {
                 ? {
                       unacknowledged: (messages || []).filter(message => message.ackable).length,
                       active: (messages || []).filter(message => message.active).length,
+                      // as the tab of the admin counts them: what stands of the level warning
+                      warnings: (messages || []).filter(message => message.level === 'warning').length,
                       events: (events || []).length,
                   }
                 : null,

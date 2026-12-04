@@ -289,17 +289,17 @@
                     "zh-cn": "显示计数"
                 },
                 "help": {
-                    "en": "Unacknowledged, active and the number of events above the lists",
-                    "de": "Unquittiert, aktiv und die Zahl der Ereignisse über den Listen",
-                    "ru": "Неквитированные, активные и число событий над списками",
-                    "pt": "Por confirmar, ativos e o número de eventos acima das listas",
-                    "nl": "Onbevestigd, actief en het aantal gebeurtenissen boven de lijsten",
-                    "fr": "Non acquittées, actives et le nombre d'événements au-dessus des listes",
-                    "it": "Non confermati, attivi e il numero di eventi sopra gli elenchi",
-                    "es": "Sin confirmar, activas y el número de eventos encima de las listas",
-                    "pl": "Niepotwierdzone, aktywne i liczba zdarzeń nad listami",
-                    "uk": "Неквитовані, активні та кількість подій над списками",
-                    "zh-cn": "列表上方显示未确认、活动中和事件数量"
+                    "en": "Unacknowledged, active, warnings and the number of events above the lists",
+                    "de": "Unquittiert, aktiv, Warnungen und die Zahl der Ereignisse über den Listen",
+                    "ru": "Неквитированные, активные, предупреждения и число событий над списками",
+                    "pt": "Por confirmar, ativos, avisos e o número de eventos acima das listas",
+                    "nl": "Onbevestigd, actief, waarschuwingen en het aantal gebeurtenissen boven de lijsten",
+                    "fr": "Non acquittées, actives, avertissements et le nombre d'événements au-dessus des listes",
+                    "it": "Non confermati, attivi, avvisi e il numero di eventi sopra gli elenchi",
+                    "es": "Sin confirmar, activas, advertencias y el número de eventos encima de las listas",
+                    "pl": "Niepotwierdzone, aktywne, ostrzeżenia i liczba zdarzeń nad listami",
+                    "uk": "Неквитовані, активні, попередження та кількість подій над списками",
+                    "zh-cn": "列表上方显示未确认、活动中、警告和事件数量"
                 },
                 "hidden": "data.show === \"events\" || data.show === \"journal\""
             },

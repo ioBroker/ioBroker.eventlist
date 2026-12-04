@@ -599,6 +599,12 @@ export default class Alarms extends Generic<AlarmsRxData, AlarmsState> {
                 color: LEVEL_COLORS.alarm,
             },
             {
+                // as the tab of the admin counts them: what stands of the level warning
+                label: Generic.t('warnings'),
+                value: messages.filter(item => item.level === 'warning').length,
+                color: LEVEL_COLORS.warning,
+            },
+            {
                 label: Generic.t('events'),
                 value: (this.state.events || []).length,
                 color: undefined,

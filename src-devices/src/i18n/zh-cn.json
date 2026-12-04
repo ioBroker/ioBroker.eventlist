@@ -51,5 +51,6 @@
     "evl_tooltip_journal_archive": "同时读取适配器的月度文件，使日志比状态记录得更久",
     "evl_unacknowledged": "未确认",
     "evl_unacknowledged_count": "%s 条未确认",
-    "evl_value": "值"
+    "evl_value": "值",
+    "evl_warnings": "警告"
 }
