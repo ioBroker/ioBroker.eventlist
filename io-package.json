@@ -1,904 +1,904 @@
 {
-    "common": {
-        "name": "eventlist",
-        "version": "3.0.0",
-        "news": {
-            "3.0.0": {
-                "en": "Updated packages\nA Minimum node.js version is 22\nMigrated to TypeScript\nAdded blockly und vis-2 widgets (only for vis-2 >= 2.20.0)",
-                "de": "Neue Pakete\nnode.js muss mindestens 22 sein\nZu TypeScript migriert\nBlockly und Vis-2 Widgets hinzugefügt (nur für Vis-2 >= 2.20.0)",
-                "ru": "Обновленные пакеты\nМинимальная версия node.js — 22\nПерешел на TypeScript\nДобавлены виджеты blockly и vis-2 (только для vis-2 >= 2.20.0)",
-                "pt": "Pacotes novos\nA versão mínima do node.js é 22\nMigrou ao TypeScript\nAdicionados widgets block e vis-2 (só para vis-2 >= 2.20.0)",
-                "nl": "Bijgewerkte pakketten\nEen minimale versie van node.js is 22\nGemigreerd naar TypeScript\nBlockly- en vis-2-widgets toegevoegd (alleen voor vis-2 >= 2.20.0)",
-                "fr": "Packages mis à jour\nLa version 22 de node.js est au minimum\nMigré vers TypeScript\nAjout de widgets Blockly et Vis-2 (uniquement pour Vis-2 >= 2.20.0)",
-                "it": "Pacchi nuovi\nUna versione minima di node.js è 22\nMigrato a TypeScript\nAggiunti widget Blockly e vis-2 (solo vis-2 >= 2.20.0)",
-                "es": "Paquetes nuevos\nLa versión mínima de node.js es 22\nMigró a TypeScript\nSe han añadido widgets blockly und vis-2 (solo para vis-2 >= 2.20.0)",
-                "pl": "Zaktualizowane pakiety\nMinimalna wersja node.js to 22\nPrzemigrowany do TypeScript\nDodano widżety blockly und vis-2 (tylko dla vis-2 >= 2.20.0)",
-                "uk": "Оновлені пакети\nМінімальна версія node.js становить 22\nПереміщено на TypeScript\nДодані віджети blockly und vis-2 (тільки для vis-2 >= 2.20.0)",
-                "zh-cn": "更新的软件包\nnode.js 的最低版本为 22\n迁移到打字稿\n添加了 blockly 和 vis-2 控件（仅适用于 vis-2 >= 2.20.0）"
-            },
-            "2.1.0": {
-                "en": "Correction for handover of a message to pushover\nThe packages were updated\nGUI migrated to vite",
-                "de": "Korrektur der Übergabe einer Nachricht an Pushover\nDie Pakete wurden aktualisiert\nGUI migrated to vite",
-                "ru": "Коррекция передачи сообщения для передачи\nПакеты были обновлены\nГУИ мигрировал в Вите",
-                "pt": "Correção para entrega de uma mensagem para empurrar\nOs pacotes foram atualizados\nGUI migrado para vite",
-                "nl": "Correctie voor overdracht van een bericht aan pushover\nDe pakketten werden bijgewerkt\nGUI gemigreerd naar vite",
-                "fr": "Correction pour le transfert d'un message à pousser\nLes paquets ont été mis à jour\nGUI migré vers rite",
-                "it": "Correzione per la consegna di un messaggio a pushover\nI pacchetti sono stati aggiornati\nGUI migrato a vite",
-                "es": "Corrección para el traspaso de un mensaje para el empuje\nLos paquetes se actualizaron\nGUI migrated to vite",
-                "pl": "Korekta dla przekazania wiadomości do przepchnięcia\nPakiety zostały zaktualizowane\nGUI migrował do Vite",
-                "uk": "Корекція для передачі повідомлення\nПакети були оновлено\nГрафічний інтерфейс",
-                "zh-cn": "信件交接的更正\n软件包已经更新\nGUI 迁移到 vite"
-            },
-            "2.0.1": {
-                "en": "Translated the duration",
-                "de": "Übersetzt die Dauer",
-                "ru": "Перевод продолжительности",
-                "pt": "Traduzido o tempo",
-                "nl": "Vertaald de duur",
-                "fr": "Traduit la durée",
-                "it": "Tradotto la durata",
-                "es": "Traducido la duración",
-                "pl": "Przetłumaczony czas trwania",
-                "uk": "Перекладав тривалість",
-                "zh-cn": "翻译期限"
-            },
-            "2.0.0": {
-                "en": "Caught errors by subscribe\nMinimum node.js version is 16",
-                "de": "Gefangene Fehler durch abonnieren\nMinimal node.js version is 16",
-                "ru": "Поймать ошибки по подписке\nМинимальная версия node.js 16",
-                "pt": "Erros de ataque por assinatura\nNode.js mínimo versão é 16",
-                "nl": "Kreeg fouten\nMinimum node",
-                "fr": "Erreurs coquines par abonnement\nVersion minimum node.js est 16",
-                "it": "Errori ricevuti da sottoscrivere\nVersione minima node.js è 16",
-                "es": "Errores comprados por suscríbete\nVersión mínima node.js es 16",
-                "pl": "Chybać o błędy abonentów\nWersja minimalna jest 16",
-                "uk": "Спіймані помилки за підписом\nМінімальний вузол.js версія 16",
-                "zh-cn": "投机错误\nA. 最低限度不适用。"
-            },
-            "1.2.3": {
-                "en": "Corrected the edit of the event sources\nAdded possibility to use default texts for strings values like for booleans",
-                "de": "Korrektur der Bearbeitung der Ereignisquellen\nZusätzliche Möglichkeit, Standardtexte für Strings-Werte wie für Booleans zu verwenden",
-                "ru": "Исправлена редакция источников события\nДобавлена возможность использования текстов по умолчанию для значений строк, таких как для booleans",
-                "pt": "Corrigido a edição das fontes do evento\nAdicionado possibilidade de usar textos padrão para valores de strings como para booleans",
-                "nl": "Vertaling:\nToegevoegde mogelijkheid om defecte teksten te gebruiken voor touwwaarden zoals voor booleans",
-                "fr": "Correction de la modification des sources de l'événement\nAjout de la possibilité d'utiliser des textes par défaut pour des valeurs de chaîne comme pour les booleans",
-                "it": "Corretto la modifica delle fonti dell'evento\nAggiunta possibilità di utilizzare i testi predefiniti per i valori delle stringhe come per i booleans",
-                "es": "Corregido la edición de las fuentes del evento\nAñadido posibilidad de utilizar textos predeterminados para valores de cadenas como para booleanos",
-                "pl": "Wykwalifikowano edytację źródeł zdarzeń\nWstępna możliwość używania domyślnych tekstów dla wartości strun takich jak booleans",
-                "uk": "Виправлено редагування джерел події\nДодано можливість використовувати типові тексти для значень рядків, таких як booleans",
-                "zh-cn": "修改活动来源的特性\n增加使用与假释等一系列价值观的违约案文的可能性"
-            },
-            "1.2.2": {
-                "en": "Corrected web page loading in web adapter",
-                "de": "Korrigierte Web-Seitenbeladung im Web-Adapter",
-                "ru": "Исправлена загрузка веб-страницы в web адаптере",
-                "pt": "Carregamento de página web correto no adaptador web",
-                "nl": "Vertaling:",
-                "fr": "Chargement correct de page web dans l'adaptateur web",
-                "it": "Caricamento pagina web corretto nell'adattatore web",
-                "es": "Carga de página web corregida en adaptador web",
-                "pl": "Wręcznik internetowy",
-                "uk": "Виправлено завантаження веб-сторінок в веб-переглядачі",
-                "zh-cn": "网址上装载网页"
-            },
-            "1.2.1": {
-                "en": "Updated GUI packages",
-                "de": "Aktualisierte GUI-Pakete",
-                "ru": "Обновленные пакеты GUI",
-                "pt": "Pacotes de GUI atualizados",
-                "nl": "Update GUI pakketten",
-                "fr": "Paquets GUI mis à jour",
-                "it": "Pacchetti GUI aggiornati",
-                "es": "Paquetes GUI actualizados",
-                "pl": "Pakiet GUI",
-                "uk": "Оновлені пакети GUI",
-                "zh-cn": "A. 最新古伊一揽子计划"
-            }
-        },
-        "titleLang": {
-            "en": "Event list",
-            "de": "Ereignisliste",
-            "ru": "Список событий",
-            "pt": "Lista de evento",
-            "nl": "Evenementenlijst",
-            "fr": "Liste des événements",
-            "it": "Elenco degli eventi",
-            "es": "Lista de eventos",
-            "pl": "Lista wydarzeń",
-            "uk": "Список подій",
-            "zh-cn": "活动列表"
-        },
-        "desc": {
-            "en": "Builds and shows the event list from desired states in admin, web and as widget",
-            "de": "Erstellt und zeigt die Ereignisliste aus den gewünschten Status in Admin, Web und als Widget an",
-            "ru": "Создает и отображает список событий из желаемых состояний в админке, в Интернете и в виде виджета.",
-            "pt": "Constrói e mostra a lista de eventos de estados desejados em admin, web e como widget",
-            "nl": "Bouwt en toont de evenementenlijst van de gewenste staten in admin, web en als widget",
-            "fr": "Construit et affiche la liste d'événements à partir des états souhaités dans admin, Web et en tant que widget",
-            "it": "Crea e mostra l'elenco degli eventi dagli stati desiderati in admin, web e come widget",
-            "es": "Crea y muestra la lista de eventos de los estados deseados en admin, web y como widget",
-            "pl": "Tworzy i wyświetla listę wydarzeń z żądanych stanów w panelu administracyjnym, internetowym i jako widget",
-            "uk": "Створює та відображає список подій з бажаних станів в адмінці, вебі та у вигляді віджета",
-            "zh-cn": "从管理员，Web和窗口小部件中的所需状态构建并显示事件列表"
-        },
-        "authors": [
-            "bluefox <dogafox@gmail.com>"
-        ],
-        "keywords": [
-            "event list",
-            "events"
-        ],
-        "licenseInformation": {
-            "license": "MIT",
-            "type": "free"
-        },
-        "platform": "Javascript/Node.js",
-        "icon": "eventlist.png",
-        "enabled": true,
-        "extIcon": "https://raw.githubusercontent.com/ioBroker/ioBroker.eventlist/master/admin/eventlist.png",
-        "readme": "https://github.com/ioBroker/ioBroker.eventlist/blob/master/README.md",
-        "loglevel": "info",
-        "localLinks": {
-            "_default": {
-                "link": "%web_protocol%://%ip%:%web_port%/eventlist/index.html",
-                "name": {
-                    "en": "Events list",
-                    "de": "Ereignisliste",
-                    "ru": "Список событий",
-                    "pt": "Lista de eventos",
-                    "nl": "Evenementen lijst",
-                    "fr": "Liste des événements",
-                    "it": "Elenco eventi",
-                    "es": "Lista de eventos",
-                    "pl": "Lista wydarzeń",
-                    "zh-cn": "活动清单"
-                },
-                "icon": "eventlist.admin/eventlist.png",
-                "color": "black",
-                "order": 5
-            }
-        },
-        "mode": "daemon",
-        "type": "visualization",
-        "eraseOnUpload": true,
-        "compact": true,
-        "materializeTab": true,
-        "messagebox": true,
-        "adminTab": {
-            "name": {
-                "en": "Event list",
-                "de": "Ereignisse",
-                "ru": "Список событий",
-                "pt": "Lista de evento",
-                "nl": "Evenementenlijst",
-                "fr": "Liste des événements",
-                "it": "Elenco degli eventi",
-                "es": "Lista de eventos",
-                "pl": "Lista wydarzeń",
-                "uk": "Список подій",
-                "zh-cn": "活动列表"
-            }
-        },
-        "supportCustoms": true,
-        "dependencies": [
-            {
-                "js-controller": ">=5.0.19"
-            }
-        ],
-        "restartAdapters": [
-            "vis-2"
-        ],
-        "adminUI": {
-            "config": "materialize",
-            "custom": "json"
-        },
-        "connectionType": "local",
-        "dataSource": "push",
-        "tier": 3,
-        "plugins": {
-            "sentry": {
-                "dsn": "https://bb1b82030b5041a68f0e065262601347@sentry.iobroker.net/191"
-            }
-        },
-        "blockly": true,
-        "visWidgets": {
-            "eventlistWidgets": {
-                "i18n": "component",
-                "name": "eventlistWidgets",
-                "url": "eventlist/customWidgets.js",
-                "bundlerType": "module",
-                "components": [
-                    "Alarms",
-                    "Events",
-                    "PdfButton"
-                ]
-            }
-        },
-        "deviceWidgets": {
-            "components": [
-                {
-                    "name": "EventlistLastEventComponent",
-                    "label": {
-                        "en": "Last event",
-                        "de": "Letztes Ereignis",
-                        "ru": "Последнее событие",
-                        "pt": "Último evento",
-                        "nl": "Laatste gebeurtenis",
-                        "fr": "Dernier événement",
-                        "it": "Ultimo evento",
-                        "es": "Último evento",
-                        "pl": "Ostatnie zdarzenie",
-                        "uk": "Остання подія",
-                        "zh-cn": "最后事件"
-                    },
-                    "description": {
-                        "en": "Shows the last event, the click opens the whole list",
-                        "de": "Zeigt das letzte Ereignis, der Klick öffnet die ganze Liste",
-                        "ru": "Показывает последнее событие, по клику открывается весь список",
-                        "pt": "Mostra o último evento, o clique abre a lista completa",
-                        "nl": "Toont de laatste gebeurtenis, de klik opent de hele lijst",
-                        "fr": "Affiche le dernier événement, le clic ouvre la liste entière",
-                        "it": "Mostra l ultimo evento, il clic apre l intero elenco",
-                        "es": "Muestra el último evento, el clic abre la lista completa",
-                        "pl": "Pokazuje ostatnie zdarzenie, kliknięcie otwiera całą listę",
-                        "uk": "Показує останню подію, клік відкриває весь список",
-                        "zh-cn": "显示最后一个事件，点击打开整个列表"
-                    },
-                    "icon": "lastEvent.png"
-                },
-                {
-                    "name": "EventlistAlarmsComponent",
-                    "label": {
-                        "en": "Alarms",
-                        "de": "Alarme",
-                        "ru": "Аварии",
-                        "pt": "Alarmes",
-                        "nl": "Alarmen",
-                        "fr": "Alarmes",
-                        "it": "Allarmi",
-                        "es": "Alarmas",
-                        "pl": "Alarmy",
-                        "uk": "Аварії",
-                        "zh-cn": "报警"
-                    },
-                    "description": {
-                        "en": "Shows the worst standing alarm, the click opens the alarms and the events",
-                        "de": "Zeigt den schlimmsten anstehenden Alarm, der Klick öffnet Alarme und Ereignisse",
-                        "ru": "Показывает самую тяжёлую активную аварию, по клику открываются аварии и события",
-                        "pt": "Mostra o alarme ativo mais grave, o clique abre os alarmes e os eventos",
-                        "nl": "Toont het ernstigste openstaande alarm, de klik opent de alarmen en de gebeurtenissen",
-                        "fr": "Affiche l'alarme présente la plus grave, le clic ouvre les alarmes et les événements",
-                        "it": "Mostra l'allarme attivo più grave, il clic apre gli allarmi e gli eventi",
-                        "es": "Muestra la alarma activa más grave, el clic abre las alarmas y los eventos",
-                        "pl": "Pokazuje najpoważniejszy aktywny alarm, kliknięcie otwiera alarmy i zdarzenia",
-                        "uk": "Показує найважчу активну аварію, клік відкриває аварії та події",
-                        "zh-cn": "显示最严重的存在报警，点击可打开报警与事件"
-                    },
-                    "icon": "lastEvent.png"
-                }
-            ]
-        },
-        "webComponents": [
-            {
-                "manifest": "webcomponents/eventlist-events.json",
-                "tag": "iob-eventlist-events",
-                "name": {
-                    "en": "Events",
-                    "de": "Ereignisse",
-                    "ru": "События",
-                    "pt": "Eventos",
-                    "nl": "Gebeurtenissen",
-                    "fr": "Événements",
-                    "it": "Eventi",
-                    "es": "Eventos",
-                    "pl": "Zdarzenia",
-                    "uk": "Події",
-                    "zh-cn": "事件"
-                },
-                "icon": "../eventlist.png",
-                "size": {
-                    "width": 400,
-                    "height": 300
-                }
-            },
-            {
-                "manifest": "webcomponents/eventlist-last-event.json",
-                "tag": "iob-eventlist-last-event",
-                "name": {
-                    "en": "Last event",
-                    "de": "Letztes Ereignis",
-                    "ru": "Последнее событие",
-                    "pt": "Último evento",
-                    "nl": "Laatste gebeurtenis",
-                    "fr": "Dernier événement",
-                    "it": "Ultimo evento",
-                    "es": "Último evento",
-                    "pl": "Ostatnie zdarzenie",
-                    "uk": "Остання подія",
-                    "zh-cn": "最后事件"
-                },
-                "icon": "../eventlist.png",
-                "size": {
-                    "width": 300,
-                    "height": 150
-                }
-            },
-            {
-                "manifest": "webcomponents/eventlist-alarms.json",
-                "tag": "iob-eventlist-alarms",
-                "name": {
-                    "en": "Alarms",
-                    "de": "Alarme",
-                    "ru": "Аварии",
-                    "pt": "Alarmes",
-                    "nl": "Alarmen",
-                    "fr": "Alarmes",
-                    "it": "Allarmi",
-                    "es": "Alarmas",
-                    "pl": "Alarmy",
-                    "uk": "Аварії",
-                    "zh-cn": "报警"
-                },
-                "icon": "../eventlist.png",
-                "size": {
-                    "width": 400,
-                    "height": 300
-                }
-            },
-            {
-                "manifest": "webcomponents/eventlist-pdf.json",
-                "tag": "iob-eventlist-pdf",
-                "name": {
-                    "en": "PDF",
-                    "de": "PDF",
-                    "ru": "PDF",
-                    "pt": "PDF",
-                    "nl": "PDF",
-                    "fr": "PDF",
-                    "it": "PDF",
-                    "es": "PDF",
-                    "pl": "PDF",
-                    "uk": "PDF",
-                    "zh-cn": "PDF"
-                },
-                "icon": "../eventlist.png",
-                "size": {
-                    "width": 200,
-                    "height": 100
-                }
-            }
-        ],
-        "supportedMessages": {}
+  "common": {
+    "name": "eventlist",
+    "version": "3.1.0",
+    "news": {
+      "3.1.0": {
+        "en": "Added devices widget\nAdded messages with levels, coming and going, and acknowledgement\nAdded delays, hysteresis, groups, flapping protection, suppression and horn for the messages\nAdded the tab with the standing messages and the acknowledgement in the admin\nBrought the settings of a state back into the custom tab of the objects, as a JSON config component\nAdded several limits per state: `> 200` a warning, `> 300` a fatal. One message whose level follows the value, every limit with its own text, acknowledgement duty and priority\nThe messages can be set in the custom tab of the objects as well, not only in the instance settings\nAdded `Only the message in the event list`: a state that is watched for its message writes only the coming and the going of it, not every value it takes\nDurations are written with a space and with proper unit words in all languages (`15 Sek.` instead of `15Sekunde`)\nFixed: a message that does not have to be acknowledged is no longer shown as `not acknowledged`, it says `came` or `gone`\nThe values in the GUI follow the setting `Comma as decimal separator` of ioBroker\nAdded the alarm classes: four levels with three sub-levels each, the severity of OPC UA (1 to 1000), and own classes with name, colour, icon, acknowledgement duty and severity. The selection of a class is a tree\nThe level `error` is called `alarm` now, as OPC UA and PCS 7 call it\nA class below the alarm line of OPC UA (severity 400) does not stand: it writes only its coming into the event list. That is what the `info` classes do\nThe ID of an own alarm class can be changed, and every state that uses it is changed with it. Two classes cannot carry the same name any more\nThe event list shows the coming, the going and the acknowledgement as `K`, `G` and `Q` in a column of their own, and the name of the state with its ID below it\nThe alarm view follows the SCADA concept: unacknowledged alarms sort before acknowledged ones of the same severity, the table shows the acknowledgement time, the going time and the priority, and a counter strip says how many are unacknowledged, active and how many events there are\nAdded the states `messages.active` (alarms whose condition is true right now) and `eventCount`\nFixed: the times in the admin were written in English (`Sep 7th`) although the admin speaks another language - the locale of moment was registered on a copy of it that nobody used\nThe alarm journal and the table of the standing messages show the name of the state with its ID under it, the way the event list does\nA relative time like `a few seconds ago` says the exact time in its tooltip - in the event list, in both vis-2 widgets and in the widgets of the device manager\nThe tab view divides its height between the three sections and carries a line to drag between every two of them, so the alarm journal gets its own space\nThe journal is archived in one file per month (`journal/2026-09.jsonl`), so the history does not end at the length of the state. `sendTo('eventlist.0', 'journal', { archive: true, from, to })` reads them, `journalCsv` answers with a CSV table, and the journal tab, the vis-2 widget and the device manager widget can show the archived months and save what they show\nAdded the alarm journal: one entry per alarm cycle with the times of its coming, its acknowledgement, its going and its closing, in the state `messages.journal`, as a tab and as a section of the tab view, in the vis-2 widget and in the device manager widget. A new occurrence starts a new cycle, and `sendTo('eventlist.0', 'journal', { level, stateId, from, to, openOnly, limit })` asks for it\nFixed: a line of the event list lost its state and its `K`/`G` until the adapter wrote the list again, depending on which of the two states arrived first\nThe tab shows the event list and the standing messages one above the other, both can be folded away and the line between them can be dragged\nThe table of the messages shows the value the state has now next to the value that raised the message, if they are not the same\nAdded the vis-2 widget `Alarms and events`: the standing alarms and the event list in one widget, and the attributes decide what is shown and how much of each\nAdded the device manager widget `Alarms`: the tile shows the worst standing alarm, the click opens the alarms and the events\nFixed: a message kept standing after its limits were changed. The messages of a state are looked at again as soon as its settings change, and not only at its next value\nThe value column of the event list and of the message table shows the unit of the state\nAdded a closeable info box that explains how a standing message works, and tooltips for `Only changes` and `Only in alarm state`\nTranslated the whole GUI into all eleven languages, the words of the messages included\nFixed: a click into the first rows of the event list opened the dialog of a toolbar button instead of selecting the row. The text of the button had a line box of 336 pixels and hung invisibly over the table\nFixed the alarm mode, that was switched off by every restart\nAdded web components for Aura and other hosts (`common.webComponents`): `<iob-eventlist-events>`, `<iob-eventlist-last-event>`, `<iob-eventlist-alarms>` and `<iob-eventlist-pdf>`\nAdded the short form of the web component manifests (tag, name, icon, size) to `common.webComponents`, so that hosts like Aura can list the components before the adapter is installed; the build writes it with `iob-web-components sync-io-package`\nAn alarm that waits for its acknowledgement flashes its level, as in a control room: the chip changes every half second between filled and framed, all of them in step, in `<iob-eventlist-alarms>`, in the vis-2 widget and in the widget of the device manager. Who asked the system for less motion gets a frame inside the chip instead\nThe counter strip above the alarms says how many warnings stand as well, between `active` and `events`, in `<iob-eventlist-alarms>`, in the vis-2 widget and in the widget of the device manager - as the tab of the admin did already\nUpdated packages",
+        "de": "Geräte-Widget hinzugefügt\nNachrichten mit Stufen, Kommen und Gehen und Quittung hinzugefügt\nWartezeiten, Hysterese, Gruppen, Schlagschutz und Hupe für die Meldungen hinzugefügt\nTab mit den Dauernachrichten und der Bestätigung im Admin hinzugefügt\nStatuseinstellungen als JSON-Config-Komponente wieder im Custom Tab der Objekte\nMehrere Limits pro Staat hinzugefügt: `> 200` Warnung, `> 300` fatal. Eine Nachricht, deren Stufe dem Wert folgt, jedes Limit mit eigenem Text, Quittierpflicht und Priorität\nDie Nachrichten können auch im Tab „Benutzerdefiniert“ eingestellt werden, nicht nur\n`Nur die Nachricht in der Event-Liste` hinzugefügt: Ein Staat, der beobachtet wird, schreibt nur das Kommen und Gehen, nicht jeden Wert\nDauern werden in allen Sprachen mit Leerzeichen und Einheiten angegeben (`15 Sek.` statt `15 Sekunde`)\nBehoben: Eine Nachricht, die nicht bestätigt werden muss, heißt es nicht mehr „kam“ oder „gegangen“\nDie Werte in der GUI folgen der Einstellung `Komma als Dezimaltrennzeichen`\nAlarmklassen hinzugefügt: vier Stufen mit je drei Unterstufen, Schweregrad von OPC UA (1 bis 1000) und eigene Klassen mit Name, Farbe, Symbol, Pflicht und Schweregrad. Die Kursauswahl ist ein Baum\nDie Stufe „Fehler“ heißt jetzt „Alarm“, wie OPC UA und PCS 7\nEine Klasse unter OPC UA (Schweregrad 400) gilt nicht. Sie schreibt nur ihr Kommen in die Eventliste. Das tun die „Info“ -Kurse\nDie ID einer eigenen Alarmklasse kann geändert werden und jeder Staat, der sie nutzt. Zwei Klassen dürfen nicht mehr denselben Namen haben\nDie Eventliste zeigt Kommen, Gehen und Bestätigen als `K`, `G` und `Q` in einer eigenen Spalte und den Namen des Staates mit seiner ID darunter\nDie Alarmansicht folgt dem SCADA-Konzept: Unbestätigte Alarme werden vor bestätigten Alarmen mit gleichem Schweregrad sortiert, die Tabelle zeigt Zeit, Laufzeit und Priorität, und ein Zähler zeigt an, wie viele unbestätigt, aktiv und wie viele Ereignisse es gibt\nStatus `messages.active` (Alarme, deren Zustand gerade wahr ist) und `EventCount` hinzugefügt\nBehoben: Die Zeiten im Admin waren auf Englisch (`Sep. 7th`), obwohl der Admin eine andere Sprache spricht — das aktuelle Lokal stand auf einer Kopie, die niemand benutzte\nDas Alarmjournal und die Tabelle der Dauermeldungen zeigen den Namen des Staates mit seiner ID darunter, so wie die Eventliste\nEine relative Zeit wie „vor ein paar Sekunden“ gibt die genaue Zeit im Tooltip an — in der Eventliste, in Vis-2-Widgets und im Gerätemanager\nDie Tab-Ansicht teilt ihre Höhe auf die drei Bereiche und ist durch eine Linie zu ziehen, sodass das Alarmjournal ein eigenes Feld hat\nDas Journal wird in einer Datei pro Monat archiviert (`journal/2026-09.jsonl`), es endet also nicht mit dem Staat. `sendTo ('eventlist.0', 'journal', {archive: true, from, to}) `liest sie, `JournalCSV` antwortet mit einer CSV-Tabelle, und das Widget Journal, Vis-2 und Device Manager können die archivierten Monate anzeigen und speichern\nDas Alarm-Journal wurde hinzugefügt: ein Eintrag pro Alarmzyklus mit den Zeiten des Kommens, der Bestätigung, des Gehens und des Schließens, im Status `messages.journal`, als Tab und als Bereich der Tab-Ansicht, im Vis-2-Widget und im Gerätemanager-Widget. Ein neuer Vorgang beginnt und `sendTo ('eventlist.0', 'journal', {level, stateId, from, to, openOnly, limit}) `fragt danach\nBehoben: Eine Zeile der Eventliste verlor ihren Status und `K`/`G`, bis der Adapter die Liste erneut schrieb, je nachdem, welcher Status zuerst kam\nDer Tab zeigt die Eventliste und die Standbotschaften übereinander, beide zusammenklappbar und ziehbar\nDie Meldungstabelle zeigt neben dem Wert, der die Meldung ausgelöst hat, falls sie nicht identisch sind\nVis-2 Widget `Alarme und Events` hinzugefügt: Daueralarme und Eventliste in einem Widget, und die Attribute bestimmen, was und wie oft\nGerätemanager-Widget `Alarms` hinzugefügt: Die Kachel zeigt den schlechtesten Alarm, der Klick öffnet\nBehoben: Eine Meldung blieb auch nach Limitänderung stehen. Die Meldungen eines Bundesstaats werden erneut geprüft, nicht erst beim nächsten Wert\nDie Wertespalte der Event- und Meldetabelle zeigt die Einheit des Staates\nEine verschließbare Infobox zur Funktion einer Dauermeldung und Tooltips für `Nur ändern` und `Nur im Alarmzustand`\nDie gesamte GUI in alle elf Sprachen übersetzt, inklusive Text\nBehoben: Ein Klick in die ersten Zeilen der Eventliste öffnete statt der Zeile eine Toolbar. Der Text des Buttons hatte 336 Pixel und hing unsichtbar über dem Tisch\nAlarmmodus behoben, bei jedem Neustart aus\n<iob-eventlist-alarms><iob-eventlist-pdf>Webkomponenten für Aura und andere Hosts hinzugefügt (`common.WebComponents`): <iob-eventlist-events>``, `,<iob-eventlist-last-event>`\nDie Kurzform der Webkomponenten-Manifeste (Tag, Name, Symbol, Größe) wurde zu `common.WebComponents` hinzugefügt, sodass Hosts wie Aura die Komponenten vor der Adapterinstallation auflisten können; der Build schreibt es mit `iob-web-components sync-io-package`\nEin Alarm, der auf seine Bestätigung wartet, blinkt wie in einem Kontrollraum: Der Chip wechselt jede halbe Sekunde zwischen gefüllt und gerahmt, alle in Schritt, in <iob-eventlist-alarms>`, im Vis-2-Widget und im Widget des Gerätemanagers. Wer das System für weniger Bewegung braucht, kriegt ein Bild im Chip\nDer Zähler über den Alarmen gibt an, wie viele Warnungen auch stehen, zwischen „aktiv“ und „Events“, in <iob-eventlist-alarms>`, im Vis-2-Widget und im Gerätemanager-Widget — wie es der Admin-Tab schon tat\nNeue Pakete",
+        "ru": "Добавлен виджет устройств\nДобавлены сообщения с уровнями, приходящими и уходящими и подтверждениями\nДобавлены задержки, гистерезис, группы, защита от хлопания, подавление и звуковой сигнал для сообщений\nДобавлена вкладка с постоянными сообщениями и подтверждением в админке\nВернул настройки состояния на настраиваемую вкладку объектов в качестве компонента конфигурации JSON\nДобавлено несколько ограничений для каждого состояния: «> 200» — предупреждение, «> 300» — фатальное. Одно сообщение, уровень которого соответствует значению, каждое ограничение содержит свой текст, обязанность подтверждения и приоритет\nСообщения также можно настроить на настраиваемой вкладке объектов, а не только в настройках экземпляра\nДобавлено «Только сообщение в списке событий»: состояние, за которым наблюдают за сообщением, записывает только его пришедшее и уходящее, а не каждое значение, которое оно принимает\nПродолжительность записывается с пробелом и правильными единичными словами на всех языках («15 сек» вместо «15 секунд»)\nИсправлено: сообщение, которое не нужно подтверждать, больше не отображается как «не подтверждено», в нем написано «пришло» или «ушло»\nЗначения в графическом интерфейсе соответствуют настройке «Запятая как десятичный разделитель» IOBroker\nДобавлены классы аварийных сигналов: четыре уровня по три подуровня на каждом, степень серьезности OPC UA (от 1 до 1000) и собственные классы с именем, цветом, значком, обязанностью подтверждения и серьезностью. Выбор класса представляет собой дерево\nУровень «ошибка» теперь называется «alarm», как его называют OPC UA и PCS 7\nКласс ниже тревожной линии OPC UA (степень серьезности 400) не стоит: он записывает только свое попадание в список событий. Именно этим и занимаются классы `info`\nИдентификатор собственного класса аварийных сигналов можно изменить, а вместе с ним — и каждое использующее его состояние. Два класса больше не могут носить одно и то же имя\nВ списке событий в отдельной колонке указаны предстоящие, уходящие и подтверждённые события в виде букв «K», «G» и «Q», а под ним — название штата с идентификатором\nОтображение аварийных сигналов соответствует концепции SCADA: неподтвержденные сигналы сортируются по сравнению с подтвержденными аналогичной степени серьезности, в таблице указаны время подтверждения, время работы и приоритет, а на счетчике указано количество неподтвержденных, активных и сколько событий произошло\nДобавлены состояния `messages.active` (сигналы, состояние которых сейчас верно) и `EventCount`\nИсправлено: время в админке было написано на английском языке («7 сентября»), хотя администратор говорит на другом языке — локаль момента была зарегистрирована на копии, которую никто не использовал\nВ журнале аварийных сигналов и таблице постоянных сообщений указано название штата с идентификатором под ним, как и в списке событий.\nОтносительное время, например «несколько секунд назад», указывает точное время во всплывающей подсказке — в списке событий, как в виджетах vis-2, так и в виджетах диспетчера устройств\nВысота вкладки разделена между тремя секциями, а между каждыми двумя секциями имеется линия, которую можно перетаскивать, поэтому журнал аварийных сигналов занимает отдельное место.\nЖурнал архивируется одним файлом в месяц (`journal/2026-09.jsonl`), поэтому история не заканчивается по мере сохранения состояния. `sendTo ('eventlist.0', 'journal', {archive: true, from, to}) `читает их, `JournalCSV` отвечает в виде таблицы CSV, а вкладка журнала, виджет vis-2 и виджет диспетчера устройств могут отображать заархивированные месяцы и сохранять отображаемое в них\nДобавлен журнал аварийных сигналов: одна запись за цикл тревоги с указанием времени его поступления, подтверждения, срабатывания и закрытия, в состоянии `messages.journal`, в виде вкладки и в разделе просмотра вкладок, в виджете vis-2 и виджете диспетчера устройств. Новое событие запускает новый цикл, и команда `sendTo ('eventlist.0', 'journal', {level, stateId, from, to, openOnly, limit}) `запрашивает его\nИсправлено: строка списка событий теряла свое состояние и значение `K`/`G` до тех пор, пока адаптер снова не записал список, в зависимости от того, какое из двух состояний пришло первым\nНа вкладке отображаются список событий и стоящие сообщения друг над другом. Оба сообщения можно сложить и перетащить линию между ними\nВ таблице сообщений указано значение состояния рядом со значением, вызвавшим сообщение, если они не совпадают\nДобавлен виджет vis-2 «Тревоги и события»: стоящие сигналы тревоги и список событий в одном виджете, а атрибуты определяют, что и сколько каждого из них отображается\nДобавлен виджет диспетчера устройств `Alarms`: на плитке отображается самый плохой сигнал тревоги, щелчок открывает сигналы тревоги и события\nИсправлено: сообщение оставалось неизменным после изменения лимитов. Сообщения состояния просматриваются снова, как только меняются его настройки, а не только по следующему значению\nВ столбце значений списка событий и таблицы сообщений указана единица измерения состояния.\nДобавлено закрывающееся информационное окно, в котором объясняется, как работает постоянное сообщение, и всплывающие подсказки для «Только изменения» и «Только в состоянии тревоги»\nПеревел весь графический интерфейс на все одиннадцать языков, включая слова сообщений\nИсправлено: нажатие на первые строки списка событий открывало диалоговое окно кнопки на панели инструментов вместо выбора строки. Текст кнопки имел размер строки 336 пикселей и незаметно висел над столом\nИсправлен режим тревоги, который отключался при каждом перезапуске\n<iob-eventlist-alarms><iob-eventlist-pdf>Добавлены веб-компоненты для Aura и других хостов (`Common.webcomponents`): `,` <iob-eventlist-events>`,` и `<iob-eventlist-last-event>`\nДобавлена краткая форма манифестов веб-компонентов (тег, имя, значок, размер) в `Common.webcomponents`, чтобы такие хосты, как Aura, могли перечислять компоненты до установки адаптера; сборка записывает его с помощью `iob-web-components sync-io-package`\nБудильник, ожидающий подтверждения, мигает своим уровнем, как в диспетчерской: чип меняется каждые полсекунды между заполнением и рамкой, причем все это происходит в режиме «<iob-eventlist-alarms>`», в виджете vis-2 и в виджете диспетчера устройств. Тот, кто попросил систему уменьшить движение, получает вместо этого рамку внутри чипа\nНа полоске счетчика над будильниками также указано, сколько предупреждений осталось между «активными» и «событиями», в «<iob-eventlist-alarms>`», виджете vis-2 и в виджете диспетчера устройств, как это уже было на вкладке администратора\nОбновленные пакеты",
+        "pt": "Widget de extras\nMensagens adicionadas com níveis, idas e vindas e confirmações\nAcrescentou atrasos, histerese, grupos, proteção, supressão e buzina às mensagens\nAdicionou a guia com as mensagens permanentes e a confirmação no admin\nRetornou as configurações de um estado à guia personalizada dos objetos, como JSON\nHá vários limites por estado: `> 200` um aviso, `> 300` um fatal. Uma mensagem cujo nível segue o valor, cada limite com texto, confirmação e prioridade\nAs mensagens também podem ser configuradas na aba dos objetos, não só na instância\nAdicionado `Somente a mensagem na lista de eventos`: um estado vigiado grava apenas as idas e vindas, nem todo valor\nAs durações são escritas com espaço e palavras unitárias em todos os idiomas (`15 sek.` em vez de `15sekunde`)\nCorrigido: uma mensagem que não precisa ser confirmada não aparece mais como “não confirmada” e diz “veio” ou “sumiu”\nOs valores na GUI seguem a opção `Vírgula como separador decimal` do IOBroker\nForam adicionadas as classes de alarme: quatro níveis com três subníveis cada, a gravidade do OPC UA (1 a 1000) e classes próprias com nome, cor, ícone, aviso e severidade. A seleção da turma é uma árvore\nO nível `erro` agora se chama `alarme`, como o OPC UA e o PCS 7\nUma classe abaixo da linha de alarme do OPC UA (severidade 400) não vale: só grava a entrada na lista de eventos. É o que as classes `info` fazem\nA ID de uma classe de alarme própria pode ser alterada e cada estado que a usa. Duas classes não podem mais ter o mesmo nome\nA lista de eventos mostra a vinda, a ida e o reconhecimento como `K`, `G` e `Q` em uma coluna própria, e o nome do estado com seu ID abaixo\nA visualização de alarmes segue o conceito SCADA: alarmes não reconhecidos são classificados antes de reconhecidos com a mesma gravidade, a tabela mostra o tempo de confirmação, a duração e a prioridade, e uma contra-faixa diz quantos estão ativos e quantos eventos existem\nForam adicionados os estados `messages.active` (alarmes atuais) e `eventCount`\nCorrigido: os horários no admin eram escritos em inglês (`7 de set`), embora o admin fale outro idioma - o local do momento foi registrado em uma cópia que ninguém usou\nO diário de alarmes e a tabela de mensagens permanentes mostram o nome do estado com seu ID, como na lista de eventos\nUm tempo relativo, como “alguns segundos atrás”, indica a hora exata na lista de eventos, nos widgets vis-2 e no gerenciador de dispositivos\nA aba divide sua altura entre as três seções e arrasta uma linha entre elas, para que o diário de alarme tenha seu próprio espaço\nO diário é arquivado em um arquivo por mês (`journal/2026-09.jsonl`), então a história não termina no estado. `sendTo ('eventlist.0', 'journal', {archive: true, from, to}) `os lê, `journalCSV` responde com uma tabela CSV e a guia journal, o widget vis-2 e o Device Manager podem mostrar os meses arquivados e salvar o que eles mostram\nFoi adicionado o diário de alarmes: uma entrada por ciclo de alarme com as horas de chegada, confirmação, ativação e fechamento, no estado `messages.journal`, como aba e seção da aba, no widget vis-2 e no gerenciador de dispositivos. Uma nova ocorrência inicia um novo ciclo e `sendTo ('eventlist.0', 'journal', {level, stateId, from, to, openOnly, limit}) `pede\nCorrigido: uma linha da lista de eventos perdia seu estado e seu `K`/`G` até o adaptador reescrevê-la, dependendo de qual estado chegou primeiro\nA aba mostra a lista de eventos e as mensagens em pé, uma sobre a outra, dobrável e arrastada a linha entre elas\nA tabela de mensagens mostra o valor que o estado tem agora ao lado do que gerou a mensagem, se não forem iguais\nAdicionado o widget vis-2 `Alarmes e eventos`: os alarmes permanentes e a lista de eventos em um widget, e os atributos decidem o que é exibido e quanto\nAdicionado o widget de gestão de dispositivos `Alarms`: o quadro mostra o pior alarme permanente, o clique abre os alarmes e eventos\nCorrigido: a mensagem era mantida após a alteração dos limites. As mensagens de um estado são reexaminadas assim que a configuração muda, e não só o próximo valor\nA coluna de valor da lista de eventos e da tabela mostra a unidade do estado\nFoi adicionada uma caixa de informações que explica como funciona uma mensagem fixa e dicas para `Só alterações` e `Só no estado de alarme`\nTraduziu toda a GUI em onze idiomas, incluindo as palavras das mensagens\nCorrigido: clicar nas primeiras linhas da lista de eventos abria um botão em vez de selecionar a linha. O texto do botão tinha uma linha de 336 pixels e ficava invisível sobre a mesa.\nCorrigido o modo de alarme, que era desligado a cada reinício\n<iob-eventlist-alarms><iob-eventlist-pdf>Adição de componentes web para Aura e outros hosts (`common.webComponents`): ``, `<iob-eventlist-events>`, `e` <iob-eventlist-last-event>`\nA forma abreviada dos manifestos de componentes web (tag, nome, ícone, tamanho) foi adicionada a `common.webComponents` para que hosts como o Aura possam listar os componentes antes da instalação do adaptador; a compilação grava com `iob-web-components sync-io-package`\nUm alarme que aguarda sua confirmação pisca, como em uma sala de controle: o chip muda a cada meio segundo entre preenchido e emoldurado, todos em etapas, em `<iob-eventlist-alarms>`, no widget vis-2 e no widget do gerenciador de dispositivos. Quem pediu menos movimento ao sistema, enquadra o chip.\nA faixa acima dos alarmes também diz quantos avisos existem, entre `ativo` e `eventos`, em ``, no widget <iob-eventlist-alarms>vis-2 e no widget do gerenciador de dispositivos - como a aba do admin já fazia\nPacotes novos",
+        "nl": "Widget voor apparaten toegevoegd\nBerichten toegevoegd met niveaus, in- en uitgaande berichten en erkenningen\nVertragingen, hysterese, groepen, klapbeveiliging, onderdrukking en claxon toegevoegd voor de berichten\nHet tabblad met de permanente berichten en de bevestiging toegevoegd in de admin\nIk heb de instellingen van een staat teruggezet naar het aangepaste tabblad van de objecten, als een JSON-configuratiecomponent\nVerschillende limieten per staat toegevoegd: `> 200` een waarschuwing, `> 300` een fatale. Eén bericht waarvan het niveau de waarde volgt, elke limiet met een eigen tekst, erkenningsplicht en prioriteit\nDe berichten kunnen ook worden ingesteld op het aangepaste tabblad van de objecten, niet alleen in de instantie-instellingen\n„Alleen het bericht in de lijst met gebeurtenissen” toegevoegd: een staat die in de gaten wordt gehouden, schrijft alleen het bericht dat komt en gaat, niet elke waarde die nodig is\nDe looptijden worden geschreven met een spatie en met de juiste eenheidswoorden in alle talen („15 Sek.` in plaats van „15 seconden”)\nOpgelost: een bericht dat niet bevestigd hoeft te worden, wordt niet langer weergegeven als „niet bevestigd”, er staat „gekomen” of „verdwenen”\nDe waarden in de GUI volgen de instelling „Komma als decimaal scheidingsteken” van IOBroker\nDe alarmklassen toegevoegd: vier niveaus met elk drie subniveaus, de ernst van OPC UA (1 tot 1000) en eigen klassen met naam, kleur, pictogram, erkenningsplicht en ernst. De selectie van een klas is een boom\nHet niveau `fout` heet nu `alarm`, zoals OPC UA en PCS 7 dat noemen\nEen klasse onder de alarmlijn van OPC UA (ernst 400) is niet geldig: er wordt alleen geschreven dat de waarde in de lijst met gebeurtenissen wordt opgenomen. Dat is wat de infoklassen doen\nDe ID van een eigen alarmklasse kan worden gewijzigd, en elke staat die de alarmklasse gebruikt, wordt daarmee gewijzigd. Twee klassen kunnen niet meer dezelfde naam dragen\nDe lijst met gebeurtenissen toont de komst, de gang en de bevestiging als `K`, `G` en `Q` in een eigen kolom, en de naam van de staat met het ID eronder\nDe alarmweergave volgt het SCADA-concept: alarmen die niet worden herkend, worden gesorteerd op alarmen met dezelfde ernst, de tabel toont de bevestigingstijd, de looptijd en de prioriteit, en een tellerstrip geeft aan hoeveel niet-erkend, actief en hoeveel gebeurtenissen er zijn\nDe statussen `messages.active` (alarmen waarvan de toestand op dit moment waar is) en `EventCount` toegevoegd\nOpgelost: de tijden in de admin waren in het Engels geschreven („7 september”), hoewel de beheerder een andere taal spreekt - de locatie van het moment werd geregistreerd op een exemplaar dat niemand heeft gebruikt\nIn het alarmjournaal en de tabel met de permanente berichten staat de naam van de staat met het identiteitsbewijs eronder, zoals op de lijst met gebeurtenissen\nEen relatieve tijd, zoals „een paar seconden geleden”, geeft de exacte tijd aan in de tooltip: in de lijst met gebeurtenissen, in zowel vis-2-widgets als in de widgets van de apparaatbeheerder.\nDe tabweergave verdeelt de hoogte over de drie secties en bevat een lijn die u tussen elke twee secties moet slepen, zodat het alarmjournaal zijn eigen ruimte krijgt\nHet tijdschrift wordt in één bestand per maand gearchiveerd (`journal/2026-09.jsonl`), zodat de geschiedenis niet eindigt bij de lengte van de staat. `sendTo ('eventlist.0', 'journal', {archive: true, from, to}) `leest ze, `JournalCSV` antwoordt met een CSV-tabel, en op het tabblad Dagboek, de vis-2-widget en de widget voor apparaatbeheer kunnen de gearchiveerde maanden worden weergegeven en kan worden opgeslagen wat ze tonen\nHet alarmjournaal toegevoegd: één item per alarmcyclus met de tijdstippen waarop het alarm aankomt, de bevestiging, de status en de sluiting ervan, in de status `messages.journal`, als tab en als onderdeel van de tabweergave, in de vis-2-widget en in de apparaatbeheerwidget. Een nieuwe gebeurtenis start een nieuwe cyclus, en `sendTo ('eventlist.0', 'journal', {level, stateID, from, to, openOnly, limit}) `vraagt erom\nOpgelost: een regel in de lijst met gebeurtenissen verloor zijn status en zijn `K`/`G` totdat de adapter de lijst opnieuw schreef, afhankelijk van welke van de twee staten als eerste aankwam\nHet tabblad toont de lijst met gebeurtenissen en de staande berichten boven elkaar. Beide kunnen worden weggevouwen en de lijn ertussen kan worden gesleept\nDe tabel met de berichten toont de waarde die de staat nu heeft naast de waarde die het bericht heeft gegenereerd, als ze niet hetzelfde zijn\nDe vis-2-widget „Alarmen en gebeurtenissen” toegevoegd: de staande alarmen en de lijst met gebeurtenissen in één widget, en de kenmerken bepalen wat er wordt weergegeven en hoeveel van elk\nDe apparaatbeheerwidget 'Alarmen' toegevoegd: op de tegel staat het alarm dat het slechtst staat, met een klik worden de alarmen en de gebeurtenissen geopend\nOpgelost: een bericht bleef staan nadat de limieten waren gewijzigd. De berichten van een staat worden opnieuw bekeken zodra de instellingen veranderen, en niet alleen naar de volgende waarde\nDe waardekolom van de lijst met gebeurtenissen en van de berichtentabel toont de eenheid van de staat\nEen afsluitbaar informatievak toegevoegd waarin wordt uitgelegd hoe een permanent bericht werkt, en tooltips voor `Alleen wijzigingen` en `Alleen in alarmstatus`\nDe volledige GUI in alle elf talen vertaald, inclusief de woorden van de berichten\nOpgelost: een klik op de eerste rijen van de lijst met gebeurtenissen opende het dialoogvenster van een knop op de werkbalk in plaats van de rij te selecteren. De tekst van de knop had een regelkader van 336 pixels en hing onzichtbaar boven de tafel.\nDe alarmmodus is opgelost, die bij elke herstart werd uitgeschakeld\n<iob-eventlist-alarms><iob-eventlist-pdf>Webcomponenten toegevoegd voor Aura en andere hosts (`Common.WebComponents`): ``, ``<iob-eventlist-events>, `` en `<iob-eventlist-last-event>`\nDe korte vorm van de manifesten van de webcomponenten (tag, naam, pictogram, grootte) toegevoegd aan `Common.WebComponents`, zodat hosts zoals Aura de componenten kunnen opsommen voordat de adapter wordt geïnstalleerd; de build schrijft het met `iob-web-components sync-io-package`\nEen alarm dat wacht op de bevestiging, knippert met zijn niveau, zoals in een controlekamer: de chip wisselt elke halve seconde tussen gevuld en ingelijst, allemaal stapsgewijs, in `<iob-eventlist-alarms>`, in de vis-2-widget en in de widget van de apparaatbeheerder. Wie het systeem om minder beweging heeft gevraagd, krijgt in plaats daarvan een frame in de chip\nOp de tellerstrip boven de alarmen staat ook hoeveel waarschuwingen er staan, tussen `active` en `events`, in ``, in <iob-eventlist-alarms>de vis-2-widget en in de widget van de apparaatbeheerder - zoals het tabblad van de beheerder al deed\nBijgewerkte pakketten",
+        "fr": "Widget Appareils ajouté\nAjout de messages avec niveaux, entrées et sorties et accusé de réception\nAjout de délais, d'hystérésis, de groupes, de protection contre les battements, de suppression et de klaxon\nAjout de l'onglet avec les messages permanents et l'accusé de réception dans l'admin\nA rétabli les paramètres d'un état dans l'onglet personnalisé des objets, en tant que composant JSON\nAjout de limites par état : « > 200 » alerte, « > 300 » fatale. Un message dont le niveau suit la valeur, chaque limite avec son propre texte, accusé de réception et priorité\nLes messages peuvent être définis dans l'onglet personnalisé des objets, et pas seulement\nAjout de « Seul le message de la liste des événements » : un État surveillé enregistre uniquement ses entrées et sorties, pas toutes les valeurs\nLes durées sont écrites avec un espace et avec les unités de mots propres dans toutes les langues (« 15 secondes » au lieu de « 15 secondes »)\nCorrigé : un message qui n'a pas besoin d'être accusé de réception n'était plus affiché comme « non accepté », il disait « arrivé » ou « disparu »\nLes valeurs de l'interface suivent le réglage « virgule comme séparateur décimal » d'IOBroker\nAjout des classes d'alarme : quatre niveaux de trois sous-niveaux chacun, la gravité de l'OPC UA (1 à 1 000), et des classes propres avec nom, couleur, icône, accusé de réception et gravité. Le choix d'un cours est un arbre\nLe niveau « erreur » s'appelle désormais « alarme », comme OPC UA et PCS 7\nUn cours en dessous de la ligne d'alarme OPC UA (gravité 400) ne tient pas : il n'est inscrit que sur la liste des événements. C'est ce que font les classes « info »\nL'ID d'une classe d'alarme peut être modifié, et chaque État qui l'utilise l'est aussi. Deux classes ne peuvent plus porter le même nom\nLa liste des événements indique l'arrivée, le départ et l'accusé de réception par « K », « G » et « Q » dans une colonne à part, ainsi que le nom de l'État avec son identifiant en dessous\nLa vue des alarmes suit le concept SCADA : les alarmes non reconnues sont classées avant les alarmes reconnues de même gravité, le tableau indique le temps d'accusé de réception, le temps de passage et la priorité, et un compteur indique combien sont non reconnues, actives et combien d'événements il y a\nAjout des états « messages.active » (alarmes dont l'état est vrai en ce moment) et « EventCount »\nCorrigé : les heures étaient écrites en anglais (« 7 septembre ») alors que l'admin parle une autre langue. Le lieu du moment était enregistré sur une copie que personne n'a utilisée\nLe journal des alarmes et le tableau des messages permanents indiquent le nom de l'État et son identifiant, comme le fait la liste des événements\nUne heure relative, « il y a quelques secondes », indique l'heure exacte dans son info-bulle, dans la liste des événements, dans les widgets Vis-2 et Device Manager\nLa vue par onglets divise sa hauteur entre les trois sections et comporte un trait entre elles. Le journal des alarmes a donc son propre espace\nLe journal est archivé dans un fichier par mois (« journal/2026-09.jsonl »), donc l'historique ne s'arrête pas à la fin de l'État. `SendTo ('eventlist.0', 'journal', {archive : true, from, to}) `les lit, `JournalCSV` répond sous forme de tableau CSV, et l'onglet Journal, les widgets vis-2 et Device Manager peuvent afficher les mois archivés et les enregistrer\nAjout du journal des alarmes : une entrée par cycle d'alarme avec les heures d'arrivée, d'accusé de réception, de départ et de fermeture, dans l'état « messages.journal », sous forme d'onglet et de section de la vue des onglets, dans les widgets vis-2 et Device Manager. Une nouvelle occurrence lance un nouveau cycle, et `SendTo ('eventlist.0', 'journal', {level, StateId, from, to, OpenOnly, limit}) le demande\nCorrigé : une ligne de la liste des événements perdait son état et son « K » ou « G » jusqu'à ce que l'adaptateur la réécrive, selon l'état arrivé en premier\nL'onglet affiche la liste des événements et les messages permanents superposés. Les deux peuvent être pliés et séparés\nLe tableau des messages indique la valeur actuelle de l'État à côté de la valeur qui a généré le message, si ce n'est pas la même\nAjout du widget vis-2 « Alarmes et événements » : les alarmes permanentes et la liste des événements dans un seul widget, et les attributs déterminent le contenu et la quantité\nAjout du widget « Alarms » du gestionnaire d'appareils : la vignette affiche l'alarme la plus grave, le clic ouvre les alarmes\nCorrigé : un message persistait après modification de ses limites. Les messages d'un état sont revus dès que ses paramètres changent, et pas seulement à sa valeur suivante\nLa colonne des valeurs de la liste des événements et du tableau des messages indique l'unité\nAjout d'une boîte d'information verrouillable expliquant le fonctionnement d'un message permanent et d'infobulles pour « Ne change que » et « En état d'alarme »\nA traduit l'intégralité de l'interface graphique dans les onze langues, y compris les mots des messages\nCorrigé : un clic sur les premières lignes de la liste des événements ouvrait la barre d'outils au lieu de sélectionner la ligne. Le texte du bouton avait une zone de 336 pixels et était invisible au-dessus du tableau\nCorrection du mode alarme, qui était désactivé à chaque redémarrage\n<iob-eventlist-alarms><iob-eventlist-pdf>Composants Web ajoutés pour Aura et d'autres hébergeurs (`common.WebComponents`) : `<iob-eventlist-events>`, `et<iob-eventlist-last-event>`\nAjout de la forme abrégée des manifestes des composants Web (tag, nom, icône, taille) à « common.WebComponents », afin que des hôtes comme Aura puissent lister les composants avant d'installer l'adaptateur ; la version l'écrit avec « iob-web-components sync-io-package »\nUne alarme qui attend son accusé de réception clignote à son niveau, comme dans une salle de contrôle : la puce passe toutes les demi-secondes entre le plein et le cadre, le tout étape par étape<iob-eventlist-alarms>, dans les widgets vis-2 et dans le widget du Device Manager. Qui a demandé moins de mouvement au système obtient un cadre dans la puce\nLe compteur au-dessus des alarmes indique le nombre d'avertissements, entre « actif » et « événements », dans « », dans le widget <iob-eventlist-alarms>vis-2 et dans le widget du gestionnaire d'appareils, comme le faisait déjà l'onglet de l'admin\nPackages mis à jour",
+        "it": "Aggiunto widget\nAggiunti messaggi con livelli, arrivi e conferme\nAggiunti ritardi, isteresi, gruppi, antifurto, soppressione e clacson per i messaggi\nAggiunta la scheda con i messaggi permanenti e l'avviso nell'admin\nHa riportato le impostazioni di stato nella scheda custom degli oggetti, come JSON\nAggiunti vari limiti per stato: `> 200` avviso, `> 300` fatale. Un messaggio il cui livello segue il valore, ogni limite con testo, riconoscimento e priorità\nI messaggi possono essere impostati anche nella scheda oggetti, non solo nelle istanze\nAggiunto `Solo il messaggio nell'elenco eventi`: uno stato controllato ne scrive solo l'andirivieni, non tutti i valori necessari\nLe durate sono scritte con uno spazio e con unità corrette in tutte le lingue (`15 Sek.` anziché `15Sekunde`)\nRisolto: un messaggio che non deve essere confermato non è più «non riconosciuto», dice «arrivato» o «andato»\nI valori nella GUI seguono l'impostazione «Virgola come decimale» di IOBroker\nAggiunte le classi di allarme: quattro livelli con tre sottolivelli ciascuno, la gravità dell'OPC UA (da 1 a 1000) e le classi proprie con nome, colore, icona e gravità. La classe scelta è ad albero\nIl livello «errore» ora si chiama «allarme», come OPC UA e PCS 7\nUna classe al di sotto della soglia di allarme OPC UA (severità 400) non è valida: è solo tra gli eventi. Ecco cosa fanno le classi `info`\nL'ID di una classe di allarme può essere modificato e con esso ogni stato che lo usa. Due classi non possono più avere lo stesso nome\nL'elenco degli eventi mostra l'arrivo, l'andata e la conferma come `K`, `G` e `Q` in una colonna a parte e il nome dello stato con il suo ID sotto\nLa visualizzazione degli allarmi segue il concetto SCADA: gli allarmi non riconosciuti vengono ordinati prima di quelli della stessa gravità, la tabella mostra l'ora, l'ora e la priorità e un contatore indica quanti sono non noti, attivi e quanti eventi ci sono\nAggiunti gli stati `messages.active` (allarmi la cui condizione è vera ora) e `eventCount`\nRisolto: gli orari nell'admin erano scritti in inglese (`7 set`) anche se parla un'altra lingua: il locale del momento era registrato su una copia usata da nessuno\nIl diario degli allarmi e la tabella dei messaggi permanenti mostrano il nome dello stato con l'ID, come l'elenco degli eventi\nUn tempo relativo come «pochi secondi fa» indica l'ora esatta nel tooltip: nell'elenco eventi, nei widget vis-2 e nel gestore dispositivi\nLa vista a schede divide l'altezza tra le tre sezioni e trascina una riga tra di esse, così il diario degli avvisi ha il suo spazio\nIl diario è archiviato in un file al mese (`journal/2026-09.jsonl`), quindi la cronologia non termina con lo stato. `sendTo ('eventlist.0', 'journal', {archive: true, from, to}) `li legge, `journalCSV` risponde con una tabella CSV e la scheda journal, i widget vis-2 e Device Manager possono mostrare i mesi archiviati e salvare ciò che mostrano\nAggiunto il diario degli allarmi: una voce per ciclo di allarme con ora di arrivo, conferma, fine e chiusura, nello stato `messages.journal`, come scheda e sezione della vista a schede, nel widget vis-2 e nel widget Device Manager. Un nuovo evento inizia un nuovo ciclo e `sendTo ('eventlist.0', 'journal', {level, stateID, from, to, openOnly, limit}) `lo richiede\nRisolto: una riga dell'elenco di eventi ha perso il suo stato e i suoi `K`/`G` finché l'adattatore non l'ha riscritto\nLa scheda mostra l'elenco degli eventi e i messaggi permanenti uno sopra l'altro, entrambi ripiegabili e trascinati\nLa tabella dei messaggi mostra il valore dello stato accanto al valore che ha generato il messaggio, se non sono uguali\nAggiunto il widget vis-2 `Allarmi ed eventi`: allarmi permanenti e lista eventi in un unico widget, e gli attributi decidono cosa mostrare e quanto\nAggiunto il widget Device Manager `Alarms`: il riquadro mostra l'allarme peggiore, il clic apre gli allarmi e gli eventi\nRisolto: un messaggio restava valido dopo la modifica dei limiti. I messaggi di uno stato vengono riesaminati non appena le impostazioni cambiano, e non solo\nLa colonna valore dell'elenco eventi e dei messaggi mostra l'unità di stato\nAggiunto un box informativo richiudibile che spiega come funziona un messaggio fisso e i tooltip per «Solo modifiche»\nHa tradotto l'intera GUI in tutte le undici lingue, incluse le parole dei messaggi\nRisolto: un clic sulle prime righe dell'elenco degli eventi apriva una barra degli strumenti anziché la riga. Il testo del pulsante era di 336 pixel ed era invisibile sul tavolo\nRisolto il modo sveglia, che si spegneva a ogni riavvio\n<iob-eventlist-last-event><iob-eventlist-alarms><iob-eventlist-pdf>Aggiunti componenti web per Aura e altri host (`Common.WebComponents`): `,`<iob-eventlist-events>, `e`\nAggiunto l'abbreviazione dei manifest dei componenti web (tag, nome, icona, dimensione) a Common.WebComponents, in modo che host come Aura possano elencare i componenti prima di installare l'adattatore\nUn allarme in attesa di conferma lampeggia, come in una sala di controllo: il chip cambia ogni mezzo secondo tra pieno e inquadrato, tutti in step, in <iob-eventlist-alarms>`, nel widget vis-2 e nel widget del device manager. Chi ha chiesto al sistema meno movimenti ottiene un frame nel chip\nLa barra sopra gli allarmi indica anche quanti avvisi sono presenti, tra `active` e `events`, in `, nel widget <iob-eventlist-alarms>vis-2 e nel widget del device manager, come già faceva la scheda admin\nPacchi nuovi",
+        "es": "Se añadió un widget de dispositivos\nHa añadido mensajes con niveles, entrada y salida y acuse de recibo\nAñadió retrasos, histéresis, grupos, protección aleteo, supresión y bocina para los mensajes\nHa añadido la pestaña con los mensajes pendientes y el acuse de recibo en la admin\nVolvió la configuración de un estado a la pestaña personalizada de los objetos, como componente de JSON\nSe han añadido varios límites por estado: > 200 por aviso, 300 por mortal. Un mensaje cuyo nivel siga al valor, cada límite con su propio texto, acuse de recibo y prioridad\nLos mensajes también se pueden configurar en la pestaña personalizada de los objetos, no solo en la instancia\nSe ha añadido «Solo el mensaje de la lista de eventos»: un estado al que se vigila su mensaje solo escribe su ir y venir, no todos los valores que toma\nLas duraciones se escriben con un espacio y con las unidades adecuadas en todos los idiomas (15 segundos en lugar de 15 segundos)\nCorregido: un mensaje que no tiene que confirmarse ya no aparece como «no confirmado», sino que dice «llegó» o «se fue»\nLos valores de la GUI siguen el ajuste «Coma como separador decimal» de IOBroker\nAñadimos las clases de alarma: cuatro niveles con tres subniveles cada uno, la gravedad del OPC UA (de 1 a 1000) y clases propias con nombre, color, icono, acuse de recibo y gravedad. La selección de una clase es un árbol\nEl nivel «error» ahora se llama «alarma», como lo llaman OPC UA y PCS 7\nUna clase por debajo de la línea de alarma del OPC UA (gravedad 400) no es válida: solo escribe su entrada en la lista de eventos. Eso es lo que hacen las clases de «info»\nEl ID de una clase de alarma propia se puede cambiar y cada estado que la utilice cambia con él. Dos clases ya no pueden llevar el mismo nombre\nLa lista de eventos muestra la llegada, la ida y el acuse de recibo como «K», «G» y «Q» en una columna propia, y el nombre del estado con su ID debajo\nLa vista de alarmas sigue el concepto de SCADA: las alarmas no confirmadas se ordenan antes que las confirmadas de la misma gravedad, la tabla muestra la hora de acuse de recibo, la hora de envío y la prioridad, y una barra de contador dice cuántas no se han confirmado, activas y cuántos eventos hay\nSe han añadido los estados `messages.active` (alarmas cuyo estado es cierto ahora mismo) y `EventCount`\nCorregido: las horas del administrador estaban escritas en inglés (7 de septiembre), aunque el administrador habla otro idioma, la configuración regional del momento estaba registrada en una copia que nadie usó\nEl diario de alarmas y la tabla de mensajes permanentes muestran el nombre del estado con su ID debajo, como lo hace la lista de eventos\nUna hora relativa, como «hace unos segundos», dice la hora exacta en la información, en la lista de eventos, en los widgets vis-2 y del gestor de dispositivos\nLa vista de pestañas divide su altura entre las tres secciones y lleva una línea entre cada dos, por lo que el diario de alarmas tiene su propio espacio\nLa revista se archiva en un archivo al mes (`journal/2026-09.jsonl`), por lo que la historia no termina a lo largo del estado. `sendTo ('eventlist.0', 'journal', {archive: true, from, to}) `los lee, `JournalCSV` responde con una tabla CSV y la pestaña del diario, el widget vis-2 y el widget del administrador de dispositivos pueden mostrar los meses archivados y guardar lo que muestran\nAñadió el diario de alarmas: una entrada por ciclo de alarma con las horas de llegada, acuse de recibo, salida y cierre, en el estado «mensajes.journal», como pestaña y sección de la vista de pestañas, en el widget vis-2 y en el widget de gestión de dispositivos. Una nueva aparición inicia un nuevo ciclo y `sendTo ('eventlist.0', 'journal', {level, StateID, from, to, openOnly, limit}) `lo pide\nCorregido: una línea de la lista de eventos perdió su estado y su «K»/«G» hasta que el adaptador la volvió a escribir, según el estado que llegara primero\nLa pestaña muestra la lista de eventos y los mensajes permanentes uno encima del otro, ambos se pueden plegar y arrastrar la línea entre ellos\nLa tabla de mensajes muestra el valor que tiene ahora el estado junto al valor que publicó el mensaje, si no son los mismos\nHa añadido el widget vis-2 «Alarmas y eventos»: las alarmas permanentes y la lista de eventos en un solo widget, y los atributos deciden qué se muestra y cuánto de cada\nSe ha añadido el widget de gestión de dispositivos «Alarmas»: el icono muestra la peor alarma en pie, el clic abre las alarmas y los eventos\nCorregido: un mensaje seguía en pie tras cambiar sus límites. Los mensajes de un estado se vuelven a ver en cuanto cambia su configuración y no solo en su siguiente valor\nLa columna de valores de la lista de eventos y de la tabla de mensajes muestra la unidad del estado\nSe ha añadido un cuadro de información que se puede cerrar y explica cómo funciona un mensaje permanente e información sobre «Solo cambios» y «Solo en estado de alarma»\nTradujo toda la GUI a los once idiomas, incluidas las palabras de los mensajes\nCorregido: al hacer clic en la primera fila de la lista de eventos, se abría el cuadro de diálogo en lugar de seleccionar la fila. El texto del botón tenía un recuadro de 336 píxeles y colgaba invisible sobre la mesa\nSe ha arreglado el modo de alarma, que se apagaba cada vez que se reiniciaba\n<iob-eventlist-alarms><iob-eventlist-pdf>Se han añadido componentes web para Aura y otros hosts (`Common.WebComponents`): `<iob-eventlist-events>,`, `y<iob-eventlist-last-event>`\nHa añadido la forma abreviada de los manifiestos de componentes web (etiqueta, nombre, icono, tamaño) a `Common.WebComponents` para que hosts como Aura puedan enumerar los componentes antes de instalar el adaptador; la versión lo escribe con `iob-web-components sync-io-package`\nUna alarma que espera a que se acuse de recibo muestra su nivel, como en una sala de control: el chip cambia cada medio segundo entre relleno y enmarcado, todo ello al mismo tiempo<iob-eventlist-alarms>, en el widget vis-2 y en el widget del gestor de dispositivos. Quien pidió menos movimiento al sistema recibe un marco en el chip\nLa tira sobre las alarmas también dice cuántos avisos hay, entre «activo» y «eventos», en ``, en el widget <iob-eventlist-alarms>vis-2 y en el widget del administrador de dispositivos, como ya lo hacía la pestaña del administrador\nPaquetes nuevos",
+        "pl": "Dodano widżet urządzeń\nDodano wiadomości z poziomami, przychodzącymi i odchodzącymi oraz potwierdzeniem\nDodano opóźnienia, histerezę, grupy, ochronę przed trzepotaniem, tłumienie i klakson dla wiadomości\nDodano kartę ze stojącymi wiadomościami i potwierdzeniem w administratorze\nPrzywrócono ustawienia stanu z powrotem do niestandardowej karty obiektów jako komponent konfiguracji JSON\nDodano kilka limitów na stan: `> 200` ostrzeżenie, `> 300` śmiertelne. Jedna wiadomość, której poziom podąża za wartością, każdy limit z własnym tekstem, obowiązkiem uznania i priorytetem\nWiadomości można również ustawić na niestandardowej karcie obiektów, nie tylko w ustawieniach instancji\nDodano „Tylko wiadomość na liście zdarzeń”: stan, który jest obserwowany pod kątem wiadomości, zapisuje tylko nadejście i odchodzenie, a nie każdą wartość, jaką przyjmuje\nCzas trwania zapisywany jest spacją i odpowiednimi słowami jednostkowymi we wszystkich językach („15 sek.” zamiast „15 sekund”)\nNaprawiono: komunikat, który nie musi być uznawany, nie jest już wyświetlany jako „nie potwierdzony”, mówi „przyszedł” lub „odszedł”\nWartości w GUI są zgodne z ustawieniem `Przecinek jako separator dziesiętnych` ioBroker\nDodano klasy alarmowe: cztery poziomy z trzema podpoziomami każdy, surowość OPC UA (od 1 do 1000) oraz własne klasy z nazwą, kolorem, ikoną, obowiązkiem potwierdzenia i surowością. Wybór klasy to drzewo\nPoziom „błąd” nazywa się teraz „alarmem”, jak nazywają go OPC UA i PCS 7\nKlasa poniżej linii alarmowej OPC UA (surowość 400) nie stoi: zapisuje tylko swoje wejście na listę zdarzeń. Tak właśnie robią klasy „info”\nIdentyfikator własnej klasy alarmu można zmienić, a każdy stan, który go używa, jest zmieniany wraz z nim. Dwie klasy nie mogą już nosić tej samej nazwy\nLista zdarzeń pokazuje nadejście, przejście i potwierdzenie jako „K”, „G” i „Q” we własnej kolumnie oraz nazwę stanu z jego identyfikatorem pod nim\nWidok alarmu jest zgodny z koncepcją SCADA: niepotwierdzone alarmy sortują się przed uznanymi alarmami o tej samej wadze, tabela pokazuje czas potwierdzenia, czas trwania i priorytet, a pasek licznika mówi, ile jest niepotwierdzonych, aktywnych i ile zdarzeń jest\nDodano stany `messages.active` (alarmy, których stan jest aktualnie prawdziwy) i `EventCount`\nNaprawiono: czasy w administratorze były napisane w języku angielskim („7 września”), chociaż administrator mówi innym językiem - lokalizacja momentu została zarejestrowana na kopii, której nikt nie używał\nDziennik alarmów i tabela wiadomości stojących pokazują nazwę stanu z jego identyfikatorem pod nim, tak jak robi to lista zdarzeń\nWzględny czas taki jak „kilka sekund temu” wskazuje dokładny czas w podpowiedzi - na liście zdarzeń, zarówno w widżetach vis-2, jak i w widżetach menedżera urządzeń\nWidok karty dzieli wysokość między trzy sekcje i przenosi linię do przeciągnięcia między każdą dwoma z nich, dzięki czemu dziennik alarmów otrzymuje własną przestrzeń\nDziennik jest archiwizowany w jednym pliku miesięcznie („journal/2026-09.jsonl”), więc historia nie kończy się na długości stanu. `sendTo ('eventlist.0', 'journal', {archive: true, from, to}) `czyta je, `JournalCSV` odpowiada za pomocą tabeli CSV, a karta dziennika, widżet vis-2 i widget menedżera urządzeń mogą wyświetlać zarchiwizowane miesiące i zapisać to, co pokazują\nDodano dziennik alarmów: jeden wpis na cykl alarmu z czasem jego nadejścia, potwierdzeniem, jego uruchomieniem i zamknięciem, w stanie „messages.journal”, jako zakładka i jako sekcja widoku karty, w widżecie vis-2 i w widżecie menedżera urządzeń. Nowe wystąpienie rozpoczyna nowy cykl i prosi o to `sendTo ('eventlist.0', 'journal', {level, stateID, from, to, openOnly, limit}) `\nNaprawiono: linia listy zdarzeń straciła swój stan i „K`/`G”, dopóki adapter nie zapisał listy ponownie, w zależności od tego, który z dwóch stanów dotarł pierwszy\nZakładka pokazuje listę zdarzeń i wiadomości stojące jeden nad drugim, oba można złożyć, a linię między nimi można przeciągnąć\nTabela wiadomości pokazuje wartość, jaką stan ma teraz obok wartości, która podniosła wiadomość, jeśli nie są takie same\nDodano widżet vis-2 „Alarmy i zdarzenia”: alarmy stojące i lista zdarzeń w jednym widżecie, a atrybuty decydują o tym, co jest wyświetlane i ile każdego z nich\nDodano widżet menedżera urządzeń „Alarmy”: kafelek pokazuje najgorszy alarm stojący, kliknięcie otwiera alarmy i zdarzenia\nNaprawiono: komunikat utrzymywał się po zmianie limitów. Komunikaty stanu są ponownie przeglądane, gdy tylko zmienią się jego ustawienia, a nie tylko przy następnej wartości\nKolumna wartości listy zdarzeń i tabeli komunikatów pokazuje jednostkę stanu\nDodano zamykane pole informacyjne, które wyjaśnia, jak działa komunikat stały, oraz podpowiedzi dla „Tylko zmiany” i „Tylko w stanie alarmowym”\nPrzetłumaczył cały GUI na wszystkie jedenaście języków, w tym słowa wiadomości\nNaprawiono: kliknięcie pierwszych wierszy listy zdarzeń otworzyło okno dialogowe przycisku paska narzędzi zamiast zaznaczania wiersza. Tekst przycisku miał pole liniowe 336 pikseli i wisiał niewidocznie nad stołem\nNaprawiono tryb alarmu, który był wyłączany przy każdym ponownym uruchomieniu\n<iob-eventlist-alarms><iob-eventlist-pdf>Dodano komponenty sieciowe dla Aura i innych hostów (`common.webcomponents`): ``<iob-eventlist-events>, `,` i <iob-eventlist-last-event>`\nDodano krótką formę manifestów komponentów internetowych (tag, nazwa, ikona, rozmiar) do `common.webcomponents`, aby hosty takie jak Aura mogli wymienić komponenty przed zainstalowaniem adaptera; kompilacja zapisuje go za pomocą `iob-web-components sync-io-package`\nAlarm, który czeka na potwierdzenie, miga na swoim poziomie, jak w sterowni: chip zmienia się co pół sekundy między wypełnieniem a oprawką, wszystkie w kroku, w <iob-eventlist-alarms>`, w widżecie vis-2 i w widżecie menedżera urządzeń. Kto poprosił system o mniejszy ruch, zamiast tego dostaje ramkę wewnątrz chipa\nPasek licznika nad alarmami mówi również, ile ostrzeżeń znajduje się między „aktywnym” a „zdarzeniami”, w „`”, w widżecie <iob-eventlist-alarms>vis-2 i w widżecie menedżera urządzeń - jak to zrobiła już karta administratora\nZaktualizowane pakiety",
+        "uk": "Доданий віджет пристроїв\nДодані повідомлення з рівнями, приходом і виходом і підтвердженням\nДодані затримки, гістерезис, групи, захист від махання, придушення та гудок для повідомлень\nДодана вкладка з постійними повідомленнями та підтвердженням в адміністраторі\nПовернув налаштування стану на спеціальну вкладку об'єктів, як компонент конфігурації JSON\nДодано кілька обмежень на стан: `> 200` попередження, `> 300` смертельне. Одне повідомлення, рівень якого відповідає значенню, кожен ліміт зі своїм текстом, обов'язком підтвердження та пріоритетом\nПовідомлення також можна встановити на спеціальній вкладці об'єктів, а не тільки в налаштуваннях екземпляра\nДодано `Тільки повідомлення в списку подіях`: стан, за яким стежать за своїм повідомленням, пише лише те, що воно прийшло і йде, а не кожне значення, яке він приймає\nТривалість записується пробілом і відповідними одиничними словами на всіх мовах (`15 сек.` замість `15Sekunde`)\nВиправлено: повідомлення, яке не потрібно визнавати, більше не відображається як «не визнано», воно говорить «прийшло» або «пішло»\nЗначення в графічному інтерфейсі відповідають налаштуванню `Кома як десятковий роздільник` IObroker\nДодано класи тривоги: чотири рівні з трьома підрівнями кожен, ступінь тяжкості OPC UA (від 1 до 1000) та власні класи з назвою, кольором, піктограмою, обов'язком визнання та суворістю. Вибір класу - це дерево\nРівень `помилка` тепер називається `alarm`, як його називають OPC UA та PCS 7\nКлас нижче рядка тривоги OPC UA (ступінь тяжкості 400) не стоїть: він записує лише своє надходження до списку подій. Це те, що роблять класи `info`\nІдентифікатор власного класу тривоги може бути змінений, і кожен стан, який його використовує, змінюється разом з ним. Два класи більше не можуть носити одну і ту ж назву\nСписок подій показує настання, хід і підтвердження як `K`, `G` і `Q` у власному стовпчику, а також назву держави з ідентифікатором під ним\nПерегляд тривоги дотримується концепції SCADA: невизнані тривоги сортуються перед визнаними сигналами такої ж тяжкості, таблиця показує час підтвердження, час виконання та пріоритет, а лічильник показує, скільки невизнаних, активних та скільки подій є\nДодано стани `messages.active` (тривоги, умова яких істинна зараз) та `EventCount`\nВиправлено: час у адміністраторі був написаний англійською мовою (`7 вересня `), хоча адміністратор розмовляє іншою мовою - локальність моменту була зареєстрована на його копії, яку ніхто не використовував\nЖурнал тривог та таблиця постійних повідомлень показують назву стану з його ідентифікатором під ним, як це робить список подій\nВідносний час на кшталт `кілька секунд того` вказує точний час у своїй підказці - у списку подій, як у віджетах vis-2, так і у віджетах диспетчера пристроїв\nВид вкладок ділить свою висоту між трьома розділами і несе лінію для перетягування між кожними двома з них, тому журнал нагадувань отримує власний простір\nЖурнал архівується в одному файлі на місяць (`journal/2026-09.jsonl`), тому історія не закінчується на довжині штату. `sendTo ('eventlist.0', 'journal', {archive: true, from, to}) `читає їх, `JournalCSV` відповідає таблицею CSV, а вкладка журналу, віджет vis-2 та віджет диспетчера пристроїв можуть показувати архівовані місяці та зберігати те, що вони показують\nДодано журнал тривоги: один запис за цикл тривоги з часом його настання, його підтвердженням, його ходом та закриттям, у стані `messages.journal`, як вкладка та як розділ перегляду вкладок, у віджеті vis-2 та у віджеті диспетчера пристроїв. Нове явище запускає новий цикл, і `sendTo ('eventlist.0', 'journal', {level, stateID, from, to, openOnly, limit}) `запитує його\nВиправлено: рядок списку подій втратив свій стан і його `K`/`G`, доки адаптер не записав список знову, залежно від того, який із двох станів надійшов першим\nНа вкладці відображається список подій та стоячі повідомлення один над одним, обидва можна скласти, а лінію між ними можна перетягнути\nУ таблиці повідомлень показано значення, яке зараз має стан поруч із значенням, яке підняло повідомлення, якщо вони не однакові\nДодано віджет vis-2 `Сигнали та події`: стоячі будильники та список подій в одному віджеті, а атрибути визначають, що буде показано та скільки кожного з них\nДодано віджет диспетчера пристроїв `Сигналізація`: плитка показує найгіршу тривогу, клацання відкриває тривоги та події\nВиправлено: повідомлення залишалося стоячим після зміни його лімітів. Повідомлення стану переглядаються знову, як тільки змінюються його налаштування, а не тільки при наступному значенні\nСтовпець значень списку подій та таблиці повідомлень показує одиницю стану\nДодано вікно інформації, яке можна закрити, яке пояснює, як працює постійне повідомлення, та підказки для «Тільки зміни» та «Тільки у стані тривоги»\nПереклав весь графічний інтерфейс на всі одинадцять мов, слова повідомлень включені\nВиправлено: клацання в перші рядки списку подій відкрило діалогове вікно кнопки панелі інструментів замість вибору рядка. Текст кнопки мав лінійку 336 пікселів і невидимо висів над столом\nВиправлено режим тривоги, який вимикався при кожному перезапуску\n<iob-eventlist-alarms><iob-eventlist-pdf>Додані веб-компоненти для Aura та інших хостів (`Common.WebComponents`): ``, ``<iob-eventlist-events>, `` і `<iob-eventlist-last-event>`\nДодано коротку форму маніфестів веб-компонента (тег, ім'я, піктограма, розмір) до `Common.WebComponents`, щоб такі хости, як Aura, могли перелічити компоненти до встановлення адаптера; збірка записує його за допомогою `iob-web-components sync-io-package`\nСигналізація, яка чекає свого підтвердження, блимає своїм рівнем, як у контрольній кімнаті: чіп змінюється кожні півсекунди між заповненим та обрамленим, усі вони поетапно, у `<iob-eventlist-alarms>`, у віджеті vis-2 та у віджеті диспетчера пристроїв. Хто попросив систему менше руху, замість цього отримує кадр всередині чіпа\nЛічильник над сигналізаціями говорить, скільки попереджень стоїть також, між `active` і `events`, в ``, у віджеті <iob-eventlist-alarms>vis-2 та у віджеті диспетчера пристроїв - як це вже робила вкладка адміністратора\nОновлені пакети",
+        "zh-cn": "添加了设备小部件\n添加了带有关卡、来来去去和确认的消息\n为消息增加了延迟、滞后、群组、抖动保护、抑制和喇叭\n在管理员中添加了包含常设消息和确认的选项卡\n将状态设置作为 JSON 配置组件带回对象的自定义选项卡中\n为每个州添加了几个限制：`> 200` 为警告，`> 300` 为致命限制。一条消息的级别遵循值，每个限制都有自己的文本、确认义务和优先级\n消息也可以在对象的自定义选项卡中设置，而不仅仅是在实例设置中\n添加了 “只有事件列表中的消息”：监视其消息的状态只写入其来去去，而不是它需要的所有值\n在所有语言中，持续时间都是用空格和适当的单位词写的（`15 Sek.`而不是 `15Sekunde`）\n修复：不必确认的消息不再显示为 “未确认”，它显示 “来了” 或 “走了”\nGUI 中的值遵循 IOBroker 的 “逗号作为十进制分隔符” 的设置\n增加了警报类别：四个级别，每个级别有三个子级别，OPC UA 的严重性（1 到 1000），以及带有名称、颜色、图标、确认职责和严重性的自有等级。类的选择是一棵树\n正如 OPC UA 和 PCS 7 所说的那样，“错误” 关卡现在被称为 “警报”\n低于 OPC UA 警报线（严重性为 400）的等级是站不住脚的：它只写入事件列表的内容。这就是 “信息” 类所做的\n可以更改自己的警报类的 ID，并且使用该类的每个状态都会随之更改。两个班不能再使用同一个名字了\n事件列表将即将到来、正在进行和确认的内容分别显示在一列中以 `K`、`G`和`Q`表示，并在其下方显示其ID的州名\n警报视图遵循 SCADA 概念：未确认的警报先于已确认的相同严重性的警报排序，该表显示确认时间、持续时间和优先级，计数条显示有多少未确认、处于活动状态以及有多少事件\n添加了 “messages.active”（当前状态为真的警报）和 eventCount 状态\n修复：尽管管理员会说另一种语言，但管理员中的时间还是用英语写的（“9月7日”）——当前的语言环境是在没人使用的副本上注册的\n警报日志和常设消息表显示状态名称及其下方的ID，就像事件列表一样\n像 “几秒钟前” 这样的相对时间会显示其工具提示中的确切时间，即事件列表、vis-2 小部件和设备管理器的小部件中\n选项卡视图将其高度划分为三个部分，并在每两个部分之间有一条线可以拖动，因此警报日志有自己的空间\n该日记每月存档在一个文件中（`journal/2026-09.jsonl`），因此历史记录不会在状态结束时结束。`sendTo ('eventlist.0', 'journal', {archive: true, from, true, to}) `读取它们，`journalCSV` 使用 CSV 表格回答，日记选项卡、vis-2 小部件和设备管理器小部件可以显示存档的月份并保存显示的内容\n添加了警报日志：在 vis-2 控件和设备管理器小部件中，在 “messages.journal” 状态下，每个警报周期都有一个条目，包括警报周期的到来、确认、开始和关闭，作为选项卡和选项卡视图的一部分。新的事件开始了新的周期，而 `sendTo ('eventlist.0'、'journal'、{level、stateID、from、to、openOnly、limit}) `会要求这样做\n修复：在适配器再次写入列表之前，事件列表中的一行会丢失其状态和 `K`/`G`，具体取决于两种状态中哪一个最先到达\n该选项卡一个接一个地显示事件列表和常设消息，两者都可以折叠起来，也可以拖动它们之间的线\n消息表显示该州现在在引发消息的值旁边的值（如果它们不相同）\n添加了 vis-2 控件 “警报和事件”：常备警报和事件列表集中在一个控件中，属性决定显示的内容以及每个小部件的显示量\n添加了设备管理器小工具 “Alarms”：该图块显示最差的常备警报，点击即可打开警报和事件\n修复：一条消息在限制更改后仍然有效。状态的设置更改后会立即再次查看其消息，而不仅仅是查看其下一个值\n事件列表和消息表的值列显示状态的单位\n添加了一个可关闭的信息框来解释常备消息的工作原理，以及 “仅限更改” 和 “仅限警报状态” 的工具提示\n将整个 GUI 翻译成所有十一种语言，消息中的文字包括\n修复：点击事件列表的第一行会打开工具栏按钮的对话框，而不是选择该行。按钮的文字有一个 336 像素的线路框，隐形地挂在桌子上方\n修复了每次重启都会关闭的警报模式\n<iob-eventlist-last-event><iob-eventlist-alarms><iob-eventlist-pdf>为 Aura 和其他主机 (`common.webComponents`) 添加了 Web 组件：`<iob-eventlist-events>、`、`和`\n将 Web 组件清单（标签、名称、图标、大小）的简写形式添加到 `common.webComponents` 中，这样像 Aura 这样的主机就可以在安装适配器之前列出组件；该版本使用 `iob-web-components sync-io-package` 写入组件\n等待确认的警报会闪烁其级别，就像在控制室中一样：芯片在填充和成帧之间每半秒钟变化一次，所有这些都在` <iob-eventlist-alarms>`中，在vis-2小部件和设备管理器的控件中同步变化。谁要求系统减少动作，改为在芯片内放一个画面\n警报上方的计数条还显示了在 “活动” 和 “事件” 之间、在 “v <iob-eventlist-alarms>is-2 控件和设备管理器” 的小部件中有多少警告，就像管理员的选项卡已经做的那样\n更新的软件包"
+      },
+      "3.0.0": {
+        "en": "Updated packages\nA Minimum node.js version is 22\nMigrated to TypeScript\nAdded blockly und vis-2 widgets (only for vis-2 >= 2.20.0)",
+        "de": "Neue Pakete\nnode.js muss mindestens 22 sein\nZu TypeScript migriert\nBlockly und Vis-2 Widgets hinzugefügt (nur für Vis-2 >= 2.20.0)",
+        "ru": "Обновленные пакеты\nМинимальная версия node.js — 22\nПерешел на TypeScript\nДобавлены виджеты blockly и vis-2 (только для vis-2 >= 2.20.0)",
+        "pt": "Pacotes novos\nA versão mínima do node.js é 22\nMigrou ao TypeScript\nAdicionados widgets block e vis-2 (só para vis-2 >= 2.20.0)",
+        "nl": "Bijgewerkte pakketten\nEen minimale versie van node.js is 22\nGemigreerd naar TypeScript\nBlockly- en vis-2-widgets toegevoegd (alleen voor vis-2 >= 2.20.0)",
+        "fr": "Packages mis à jour\nLa version 22 de node.js est au minimum\nMigré vers TypeScript\nAjout de widgets Blockly et Vis-2 (uniquement pour Vis-2 >= 2.20.0)",
+        "it": "Pacchi nuovi\nUna versione minima di node.js è 22\nMigrato a TypeScript\nAggiunti widget Blockly e vis-2 (solo vis-2 >= 2.20.0)",
+        "es": "Paquetes nuevos\nLa versión mínima de node.js es 22\nMigró a TypeScript\nSe han añadido widgets blockly und vis-2 (solo para vis-2 >= 2.20.0)",
+        "pl": "Zaktualizowane pakiety\nMinimalna wersja node.js to 22\nPrzemigrowany do TypeScript\nDodano widżety blockly und vis-2 (tylko dla vis-2 >= 2.20.0)",
+        "uk": "Оновлені пакети\nМінімальна версія node.js становить 22\nПереміщено на TypeScript\nДодані віджети blockly und vis-2 (тільки для vis-2 >= 2.20.0)",
+        "zh-cn": "更新的软件包\nnode.js 的最低版本为 22\n迁移到打字稿\n添加了 blockly 和 vis-2 控件（仅适用于 vis-2 >= 2.20.0）"
+      },
+      "2.1.0": {
+        "en": "Correction for handover of a message to pushover\nThe packages were updated\nGUI migrated to vite",
+        "de": "Korrektur der Übergabe einer Nachricht an Pushover\nDie Pakete wurden aktualisiert\nGUI migrated to vite",
+        "ru": "Коррекция передачи сообщения для передачи\nПакеты были обновлены\nГУИ мигрировал в Вите",
+        "pt": "Correção para entrega de uma mensagem para empurrar\nOs pacotes foram atualizados\nGUI migrado para vite",
+        "nl": "Correctie voor overdracht van een bericht aan pushover\nDe pakketten werden bijgewerkt\nGUI gemigreerd naar vite",
+        "fr": "Correction pour le transfert d'un message à pousser\nLes paquets ont été mis à jour\nGUI migré vers rite",
+        "it": "Correzione per la consegna di un messaggio a pushover\nI pacchetti sono stati aggiornati\nGUI migrato a vite",
+        "es": "Corrección para el traspaso de un mensaje para el empuje\nLos paquetes se actualizaron\nGUI migrated to vite",
+        "pl": "Korekta dla przekazania wiadomości do przepchnięcia\nPakiety zostały zaktualizowane\nGUI migrował do Vite",
+        "uk": "Корекція для передачі повідомлення\nПакети були оновлено\nГрафічний інтерфейс",
+        "zh-cn": "信件交接的更正\n软件包已经更新\nGUI 迁移到 vite"
+      },
+      "2.0.1": {
+        "en": "Translated the duration",
+        "de": "Übersetzt die Dauer",
+        "ru": "Перевод продолжительности",
+        "pt": "Traduzido o tempo",
+        "nl": "Vertaald de duur",
+        "fr": "Traduit la durée",
+        "it": "Tradotto la durata",
+        "es": "Traducido la duración",
+        "pl": "Przetłumaczony czas trwania",
+        "uk": "Перекладав тривалість",
+        "zh-cn": "翻译期限"
+      },
+      "2.0.0": {
+        "en": "Caught errors by subscribe\nMinimum node.js version is 16",
+        "de": "Gefangene Fehler durch abonnieren\nMinimal node.js version is 16",
+        "ru": "Поймать ошибки по подписке\nМинимальная версия node.js 16",
+        "pt": "Erros de ataque por assinatura\nNode.js mínimo versão é 16",
+        "nl": "Kreeg fouten\nMinimum node",
+        "fr": "Erreurs coquines par abonnement\nVersion minimum node.js est 16",
+        "it": "Errori ricevuti da sottoscrivere\nVersione minima node.js è 16",
+        "es": "Errores comprados por suscríbete\nVersión mínima node.js es 16",
+        "pl": "Chybać o błędy abonentów\nWersja minimalna jest 16",
+        "uk": "Спіймані помилки за підписом\nМінімальний вузол.js версія 16",
+        "zh-cn": "投机错误\nA. 最低限度不适用。"
+      },
+      "1.2.3": {
+        "en": "Corrected the edit of the event sources\nAdded possibility to use default texts for strings values like for booleans",
+        "de": "Korrektur der Bearbeitung der Ereignisquellen\nZusätzliche Möglichkeit, Standardtexte für Strings-Werte wie für Booleans zu verwenden",
+        "ru": "Исправлена редакция источников события\nДобавлена возможность использования текстов по умолчанию для значений строк, таких как для booleans",
+        "pt": "Corrigido a edição das fontes do evento\nAdicionado possibilidade de usar textos padrão para valores de strings como para booleans",
+        "nl": "Vertaling:\nToegevoegde mogelijkheid om defecte teksten te gebruiken voor touwwaarden zoals voor booleans",
+        "fr": "Correction de la modification des sources de l'événement\nAjout de la possibilité d'utiliser des textes par défaut pour des valeurs de chaîne comme pour les booleans",
+        "it": "Corretto la modifica delle fonti dell'evento\nAggiunta possibilità di utilizzare i testi predefiniti per i valori delle stringhe come per i booleans",
+        "es": "Corregido la edición de las fuentes del evento\nAñadido posibilidad de utilizar textos predeterminados para valores de cadenas como para booleanos",
+        "pl": "Wykwalifikowano edytację źródeł zdarzeń\nWstępna możliwość używania domyślnych tekstów dla wartości strun takich jak booleans",
+        "uk": "Виправлено редагування джерел події\nДодано можливість використовувати типові тексти для значень рядків, таких як booleans",
+        "zh-cn": "修改活动来源的特性\n增加使用与假释等一系列价值观的违约案文的可能性"
+      },
+      "1.2.2": {
+        "en": "Corrected web page loading in web adapter",
+        "de": "Korrigierte Web-Seitenbeladung im Web-Adapter",
+        "ru": "Исправлена загрузка веб-страницы в web адаптере",
+        "pt": "Carregamento de página web correto no adaptador web",
+        "nl": "Vertaling:",
+        "fr": "Chargement correct de page web dans l'adaptateur web",
+        "it": "Caricamento pagina web corretto nell'adattatore web",
+        "es": "Carga de página web corregida en adaptador web",
+        "pl": "Wręcznik internetowy",
+        "uk": "Виправлено завантаження веб-сторінок в веб-переглядачі",
+        "zh-cn": "网址上装载网页"
+      }
     },
-    "native": {
-        "maxLength": 100,
-        "dateFormat": "MMM Do, HH:mm:ss",
-        "relativeTime": 3600,
-        "defaultBooleanTextTrue": "",
-        "defaultBooleanTextFalse": "",
-        "defaultBooleanText": "",
-        "defaultBooleanColorTrue": "",
-        "defaultBooleanColorFalse": "",
-        "defaultBooleanIconTrue": "",
-        "defaultBooleanIconFalse": "",
-        "defaultNonBooleanText": "",
-        "defaultStringTexts": [],
-        "language": "",
-        "stateId": true,
-        "icons": true,
-        "duration": true,
-        "license": "",
-        "pdfButton": false,
-        "pdfSettings": {
-            "orientation": "portrait",
-            "enabledTime": true,
-            "enabledEvent": true,
-            "enabledValue": true,
-            "enabledDuration": true,
-            "widthTime": 105,
-            "widthEvent": 200,
-            "widthValue": 110,
-            "widthDuration": 100,
-            "textTime": "Time",
-            "textEvent": "Event",
-            "textValue": "Value",
-            "textDuration": "Duration",
-            "textColor": "#000000",
-            "paddingLeft": 60,
-            "paddingTopFirst": 120,
-            "paddingTop": 60,
-            "pageWidth": 510,
-            "pageHeight": 740,
-            "fontSize": 10,
-            "colorLineOdd": "#E8E8E8",
-            "colorLineEven": "#FFFFFF",
-            "enabledHeader": true,
-            "fontSizeHeader": 13,
-            "colorHeaderBackground": "#888888",
-            "colorHeader": "#FFFFFF",
-            "titleColor": "#000000",
-            "titleText": "Event list on {{YYYY MM DD H:mm:ss}}",
-            "titleFontSize": 18,
-            "lineHeight": 18,
-            "pageNumberOffsetX": 50,
-            "pageNumberOffsetY": 10,
-            "pageNumberFontSize": 10,
-            "pageNumberColor": "#000000",
-            "pageNumberEnabled": true,
-            "margins": {
-                "top": 30,
-                "bottom": 30,
-                "left": 30,
-                "right": 30
-            }
-        },
-        "defaultWhatsAppCMB": [],
-        "defaultTelegram": [],
-        "defaultPushover": [],
-        "deleteAlarmsByDisable": false,
-        "hornLevel": "alarm",
-        "journalLength": 1000,
-        "journalArchive": true,
-        "alarmClasses": [],
-        "flappingCount": 10,
-        "flappingInterval": 5,
-        "suppressDefault": 60
+    "titleLang": {
+      "en": "Event list",
+      "de": "Ereignisliste",
+      "ru": "Список событий",
+      "pt": "Lista de evento",
+      "nl": "Evenementenlijst",
+      "fr": "Liste des événements",
+      "it": "Elenco degli eventi",
+      "es": "Lista de eventos",
+      "pl": "Lista wydarzeń",
+      "uk": "Список подій",
+      "zh-cn": "活动列表"
     },
-    "objects": [
-        {
-            "_id": "_design/custom",
-            "language": "javascript",
-            "type": "design",
-            "views": {
-                "state": {
-                    "map": "function(doc) { doc.type === 'state' && doc.common && doc.common.custom && emit(doc._id, doc.common.custom) }"
-                }
-            }
-        }
+    "desc": {
+      "en": "Builds and shows the event list from desired states in admin, web and as widget",
+      "de": "Erstellt und zeigt die Ereignisliste aus den gewünschten Status in Admin, Web und als Widget an",
+      "ru": "Создает и отображает список событий из желаемых состояний в админке, в Интернете и в виде виджета.",
+      "pt": "Constrói e mostra a lista de eventos de estados desejados em admin, web e como widget",
+      "nl": "Bouwt en toont de evenementenlijst van de gewenste staten in admin, web en als widget",
+      "fr": "Construit et affiche la liste d'événements à partir des états souhaités dans admin, Web et en tant que widget",
+      "it": "Crea e mostra l'elenco degli eventi dagli stati desiderati in admin, web e come widget",
+      "es": "Crea y muestra la lista de eventos de los estados deseados en admin, web y como widget",
+      "pl": "Tworzy i wyświetla listę wydarzeń z żądanych stanów w panelu administracyjnym, internetowym i jako widget",
+      "uk": "Створює та відображає список подій з бажаних станів в адмінці, вебі та у вигляді віджета",
+      "zh-cn": "从管理员，Web和窗口小部件中的所需状态构建并显示事件列表"
+    },
+    "authors": [
+      "bluefox <dogafox@gmail.com>"
     ],
-    "instanceObjects": [
+    "keywords": [
+      "event list",
+      "events"
+    ],
+    "licenseInformation": {
+      "license": "MIT",
+      "type": "free"
+    },
+    "platform": "Javascript/Node.js",
+    "icon": "eventlist.png",
+    "enabled": true,
+    "extIcon": "https://raw.githubusercontent.com/ioBroker/ioBroker.eventlist/master/admin/eventlist.png",
+    "readme": "https://github.com/ioBroker/ioBroker.eventlist/blob/master/README.md",
+    "loglevel": "info",
+    "localLinks": {
+      "_default": {
+        "link": "%web_protocol%://%ip%:%web_port%/eventlist/index.html",
+        "name": {
+          "en": "Events list",
+          "de": "Ereignisliste",
+          "ru": "Список событий",
+          "pt": "Lista de eventos",
+          "nl": "Evenementen lijst",
+          "fr": "Liste des événements",
+          "it": "Elenco eventi",
+          "es": "Lista de eventos",
+          "pl": "Lista wydarzeń",
+          "zh-cn": "活动清单"
+        },
+        "icon": "eventlist.admin/eventlist.png",
+        "color": "black",
+        "order": 5
+      }
+    },
+    "mode": "daemon",
+    "type": "visualization",
+    "eraseOnUpload": true,
+    "compact": true,
+    "materializeTab": true,
+    "messagebox": true,
+    "adminTab": {
+      "name": {
+        "en": "Event list",
+        "de": "Ereignisse",
+        "ru": "Список событий",
+        "pt": "Lista de evento",
+        "nl": "Evenementenlijst",
+        "fr": "Liste des événements",
+        "it": "Elenco degli eventi",
+        "es": "Lista de eventos",
+        "pl": "Lista wydarzeń",
+        "uk": "Список подій",
+        "zh-cn": "活动列表"
+      }
+    },
+    "supportCustoms": true,
+    "dependencies": [
+      {
+        "js-controller": ">=5.0.19"
+      }
+    ],
+    "restartAdapters": [
+      "vis-2"
+    ],
+    "adminUI": {
+      "config": "materialize",
+      "custom": "json"
+    },
+    "connectionType": "local",
+    "dataSource": "push",
+    "tier": 3,
+    "plugins": {
+      "sentry": {
+        "dsn": "https://bb1b82030b5041a68f0e065262601347@sentry.iobroker.net/191"
+      }
+    },
+    "blockly": true,
+    "visWidgets": {
+      "eventlistWidgets": {
+        "i18n": "component",
+        "name": "eventlistWidgets",
+        "url": "eventlist/customWidgets.js",
+        "bundlerType": "module",
+        "components": [
+          "Alarms",
+          "Events",
+          "PdfButton"
+        ]
+      }
+    },
+    "deviceWidgets": {
+      "components": [
         {
-            "_id": "insert",
-            "common": {
-                "name": "Insert event into table",
-                "write": true,
-                "read": false,
-                "type": "json",
-                "desc": "Write following JSON object: {\"event\": \"My custom event\", \"ts\":1234455666, \"val\": \"optional value\"}"
-            },
-            "type": "state",
-            "native": {}
+          "name": "EventlistLastEventComponent",
+          "label": {
+            "en": "Last event",
+            "de": "Letztes Ereignis",
+            "ru": "Последнее событие",
+            "pt": "Último evento",
+            "nl": "Laatste gebeurtenis",
+            "fr": "Dernier événement",
+            "it": "Ultimo evento",
+            "es": "Último evento",
+            "pl": "Ostatnie zdarzenie",
+            "uk": "Остання подія",
+            "zh-cn": "最后事件"
+          },
+          "description": {
+            "en": "Shows the last event, the click opens the whole list",
+            "de": "Zeigt das letzte Ereignis, der Klick öffnet die ganze Liste",
+            "ru": "Показывает последнее событие, по клику открывается весь список",
+            "pt": "Mostra o último evento, o clique abre a lista completa",
+            "nl": "Toont de laatste gebeurtenis, de klik opent de hele lijst",
+            "fr": "Affiche le dernier événement, le clic ouvre la liste entière",
+            "it": "Mostra l ultimo evento, il clic apre l intero elenco",
+            "es": "Muestra el último evento, el clic abre la lista completa",
+            "pl": "Pokazuje ostatnie zdarzenie, kliknięcie otwiera całą listę",
+            "uk": "Показує останню подію, клік відкриває весь список",
+            "zh-cn": "显示最后一个事件，点击打开整个列表"
+          },
+          "icon": "lastEvent.png"
         },
         {
-            "_id": "delete",
-            "common": {
-                "name": "Delete event from table",
-                "write": true,
-                "read": false,
-                "type": "json",
-                "desc": "* - delete all, ID - delete events from list for specific object, timestamp - delete one event from list by timestamp (number or ISO string)"
-            },
-            "type": "state",
-            "native": {}
-        },
-        {
-            "_id": "triggerPDF",
-            "common": {
-                "name": "Generate PDF file",
-                "write": true,
-                "read": false,
-                "def": false,
-                "role": "button",
-                "type": "boolean"
-            },
-            "type": "state",
-            "native": {}
-        },
-        {
-            "_id": "alarm",
-            "common": {
-                "name": "Switch alarm state",
-                "write": true,
-                "read": true,
-                "type": "boolean",
-                "role": "switch",
-                "desc": "Toggle alarm state"
-            },
-            "type": "state",
-            "native": {}
-        },
-        {
-            "_id": "eventListRaw",
-            "common": {
-                "expert": true,
-                "name": "Raw events table",
-                "write": false,
-                "read": true,
-                "def": "[]",
-                "type": "json"
-            },
-            "type": "state",
-            "native": {}
-        },
-        {
-            "_id": "eventJSONList",
-            "common": {
-                "name": "Event JSON table",
-                "write": false,
-                "read": true,
-                "def": "[]",
-                "type": "json"
-            },
-            "type": "state",
-            "native": {}
-        },
-        {
-            "_id": "eventCount",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Number of entries in the event list",
-                    "de": "Anzahl der Einträge in der Ereignisliste",
-                    "ru": "Количество записей в списке событий"
-                },
-                "type": "number",
-                "role": "value",
-                "read": true,
-                "write": false,
-                "def": 0
-            },
-            "native": {}
-        },
-        {
-            "_id": "lastEvent",
-            "common": {
-                "name": "Last event"
-            },
-            "type": "channel",
-            "native": {}
-        },
-        {
-            "_id": "lastEvent.json",
-            "common": {
-                "name": "Last event as JSON",
-                "write": false,
-                "read": true,
-                "def": "{}",
-                "type": "json"
-            },
-            "type": "state",
-            "native": {}
-        },
-        {
-            "_id": "lastEvent.event",
-            "common": {
-                "name": "Last event text",
-                "write": false,
-                "read": true,
-                "def": "",
-                "type": "string"
-            },
-            "type": "state",
-            "native": {}
-        },
-        {
-            "_id": "lastEvent.ts",
-            "common": {
-                "name": "Last event time in ms",
-                "write": false,
-                "read": true,
-                "def": 0,
-                "role": "datetime",
-                "type": "number"
-            },
-            "type": "state",
-            "native": {}
-        },
-        {
-            "_id": "lastEvent.duration",
-            "common": {
-                "name": "Last event duration",
-                "write": false,
-                "read": true,
-                "def": 0,
-                "unit": "ms",
-                "role": "state",
-                "type": "number"
-            },
-            "type": "state",
-            "native": {}
-        },
-        {
-            "_id": "lastEvent.val",
-            "common": {
-                "name": "Last event value",
-                "write": false,
-                "read": true,
-                "role": "state",
-                "type": "mixed"
-            },
-            "type": "state",
-            "native": {}
-        },
-        {
-            "_id": "lastEvent.id",
-            "common": {
-                "name": "Last event state id",
-                "write": false,
-                "read": true,
-                "role": "state",
-                "def": "",
-                "type": "string"
-            },
-            "type": "state",
-            "native": {}
-        },
-        {
-            "_id": "messages",
-            "type": "channel",
-            "common": {
-                "name": {
-                    "en": "Standing messages",
-                    "de": "Anstehende Meldungen",
-                    "ru": "Текущие сообщения"
-                }
-            },
-            "native": {}
-        },
-        {
-            "_id": "messages.list",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Standing messages as JSON",
-                    "de": "Anstehende Meldungen als JSON",
-                    "ru": "Текущие сообщения как JSON"
-                },
-                "type": "json",
-                "role": "json",
-                "read": true,
-                "write": false,
-                "def": ""
-            },
-            "native": {}
-        },
-        {
-            "_id": "messages.journal",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Alarm journal: one entry per alarm cycle",
-                    "de": "Alarmjournal: ein Eintrag je Alarmzyklus",
-                    "ru": "Журнал аварий: одна запись на цикл аварии"
-                },
-                "type": "string",
-                "role": "json",
-                "read": true,
-                "write": false,
-                "def": "[]"
-            },
-            "native": {}
-        },
-        {
-            "_id": "messages.raw",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Standing messages, raw",
-                    "de": "Anstehende Meldungen, roh",
-                    "ru": "Текущие сообщения, сырые"
-                },
-                "type": "json",
-                "role": "json",
-                "read": true,
-                "write": false,
-                "def": ""
-            },
-            "native": {}
-        },
-        {
-            "_id": "messages.count",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Number of standing messages",
-                    "de": "Anzahl anstehender Meldungen",
-                    "ru": "Количество текущих сообщений"
-                },
-                "type": "number",
-                "role": "value",
-                "read": true,
-                "write": false,
-                "def": 0
-            },
-            "native": {}
-        },
-        {
-            "_id": "messages.active",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Alarms whose condition is true right now",
-                    "de": "Alarme, deren Bedingung gerade erfüllt ist",
-                    "ru": "Аварии, условие которых выполняется сейчас"
-                },
-                "type": "number",
-                "role": "value",
-                "read": true,
-                "write": false,
-                "def": 0
-            },
-            "native": {}
-        },
-        {
-            "_id": "messages.countFatal",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Standing messages of level fatal",
-                    "de": "Anstehende Meldungen der Stufe fatal",
-                    "ru": "Текущие сообщения уровня fatal"
-                },
-                "type": "number",
-                "role": "value",
-                "read": true,
-                "write": false,
-                "def": 0
-            },
-            "native": {}
-        },
-        {
-            "_id": "messages.countAlarm",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Standing messages of level alarm",
-                    "de": "Anstehende Meldungen der Stufe alarm",
-                    "ru": "Текущие сообщения уровня alarm"
-                },
-                "type": "number",
-                "role": "value",
-                "read": true,
-                "write": false,
-                "def": 0
-            },
-            "native": {}
-        },
-        {
-            "_id": "messages.countWarning",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Standing messages of level warning",
-                    "de": "Anstehende Meldungen der Stufe warning",
-                    "ru": "Текущие сообщения уровня warning"
-                },
-                "type": "number",
-                "role": "value",
-                "read": true,
-                "write": false,
-                "def": 0
-            },
-            "native": {}
-        },
-        {
-            "_id": "messages.countInfo",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Standing messages of level info",
-                    "de": "Anstehende Meldungen der Stufe info",
-                    "ru": "Текущие сообщения уровня info"
-                },
-                "type": "number",
-                "role": "value",
-                "read": true,
-                "write": false,
-                "def": 0
-            },
-            "native": {}
-        },
-        {
-            "_id": "messages.unacknowledged",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Unacknowledged messages",
-                    "de": "Unquittierte Meldungen",
-                    "ru": "Неквитированные сообщения"
-                },
-                "type": "number",
-                "role": "value",
-                "read": true,
-                "write": false,
-                "def": 0
-            },
-            "native": {}
-        },
-        {
-            "_id": "messages.highest",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Highest standing level",
-                    "de": "Höchste anstehende Stufe",
-                    "ru": "Высший текущий уровень"
-                },
-                "type": "string",
-                "role": "value",
-                "read": true,
-                "write": false,
-                "def": ""
-            },
-            "native": {}
-        },
-        {
-            "_id": "messages.ack",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Acknowledge a message, a group or * for all",
-                    "de": "Meldung, Gruppe quittieren oder * für alle",
-                    "ru": "Квитировать сообщение, группу или * для всех"
-                },
-                "type": "string",
-                "role": "text",
-                "read": true,
-                "write": true,
-                "def": ""
-            },
-            "native": {}
-        },
-        {
-            "_id": "messages.horn",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "An unacknowledged message stands",
-                    "de": "Eine unquittierte Meldung steht an",
-                    "ru": "Есть неквитированное сообщение"
-                },
-                "type": "boolean",
-                "role": "indicator.alarm",
-                "read": true,
-                "write": false,
-                "def": false
-            },
-            "native": {}
-        },
-        {
-            "_id": "messages.suppress",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Suppress a message or a group, as \"target:minutes\"",
-                    "de": "Meldung oder Gruppe unterdrücken, als \"Ziel:Minuten\"",
-                    "ru": "Подавить сообщение или группу, как \"цель:минуты\""
-                },
-                "type": "string",
-                "role": "text",
-                "read": true,
-                "write": true,
-                "def": ""
-            },
-            "native": {}
-        },
-        {
-            "_id": "messages.suppressed",
-            "type": "state",
-            "common": {
-                "name": {
-                    "en": "Suppressed messages and groups as JSON",
-                    "de": "Unterdrückte Meldungen und Gruppen als JSON",
-                    "ru": "Подавленные сообщения и группы как JSON"
-                },
-                "type": "json",
-                "role": "json",
-                "read": true,
-                "write": false,
-                "def": ""
-            },
-            "native": {}
+          "name": "EventlistAlarmsComponent",
+          "label": {
+            "en": "Alarms",
+            "de": "Alarme",
+            "ru": "Аварии",
+            "pt": "Alarmes",
+            "nl": "Alarmen",
+            "fr": "Alarmes",
+            "it": "Allarmi",
+            "es": "Alarmas",
+            "pl": "Alarmy",
+            "uk": "Аварії",
+            "zh-cn": "报警"
+          },
+          "description": {
+            "en": "Shows the worst standing alarm, the click opens the alarms and the events",
+            "de": "Zeigt den schlimmsten anstehenden Alarm, der Klick öffnet Alarme und Ereignisse",
+            "ru": "Показывает самую тяжёлую активную аварию, по клику открываются аварии и события",
+            "pt": "Mostra o alarme ativo mais grave, o clique abre os alarmes e os eventos",
+            "nl": "Toont het ernstigste openstaande alarm, de klik opent de alarmen en de gebeurtenissen",
+            "fr": "Affiche l'alarme présente la plus grave, le clic ouvre les alarmes et les événements",
+            "it": "Mostra l'allarme attivo più grave, il clic apre gli allarmi e gli eventi",
+            "es": "Muestra la alarma activa más grave, el clic abre las alarmas y los eventos",
+            "pl": "Pokazuje najpoważniejszy aktywny alarm, kliknięcie otwiera alarmy i zdarzenia",
+            "uk": "Показує найважчу активну аварію, клік відкриває аварії та події",
+            "zh-cn": "显示最严重的存在报警，点击可打开报警与事件"
+          },
+          "icon": "lastEvent.png"
         }
-    ]
+      ]
+    },
+    "webComponents": [
+      {
+        "manifest": "webcomponents/eventlist-events.json",
+        "tag": "iob-eventlist-events",
+        "name": {
+          "en": "Events",
+          "de": "Ereignisse",
+          "ru": "События",
+          "pt": "Eventos",
+          "nl": "Gebeurtenissen",
+          "fr": "Événements",
+          "it": "Eventi",
+          "es": "Eventos",
+          "pl": "Zdarzenia",
+          "uk": "Події",
+          "zh-cn": "事件"
+        },
+        "icon": "../eventlist.png",
+        "size": {
+          "width": 400,
+          "height": 300
+        }
+      },
+      {
+        "manifest": "webcomponents/eventlist-last-event.json",
+        "tag": "iob-eventlist-last-event",
+        "name": {
+          "en": "Last event",
+          "de": "Letztes Ereignis",
+          "ru": "Последнее событие",
+          "pt": "Último evento",
+          "nl": "Laatste gebeurtenis",
+          "fr": "Dernier événement",
+          "it": "Ultimo evento",
+          "es": "Último evento",
+          "pl": "Ostatnie zdarzenie",
+          "uk": "Остання подія",
+          "zh-cn": "最后事件"
+        },
+        "icon": "../eventlist.png",
+        "size": {
+          "width": 300,
+          "height": 150
+        }
+      },
+      {
+        "manifest": "webcomponents/eventlist-alarms.json",
+        "tag": "iob-eventlist-alarms",
+        "name": {
+          "en": "Alarms",
+          "de": "Alarme",
+          "ru": "Аварии",
+          "pt": "Alarmes",
+          "nl": "Alarmen",
+          "fr": "Alarmes",
+          "it": "Allarmi",
+          "es": "Alarmas",
+          "pl": "Alarmy",
+          "uk": "Аварії",
+          "zh-cn": "报警"
+        },
+        "icon": "../eventlist.png",
+        "size": {
+          "width": 400,
+          "height": 300
+        }
+      },
+      {
+        "manifest": "webcomponents/eventlist-pdf.json",
+        "tag": "iob-eventlist-pdf",
+        "name": {
+          "en": "PDF",
+          "de": "PDF",
+          "ru": "PDF",
+          "pt": "PDF",
+          "nl": "PDF",
+          "fr": "PDF",
+          "it": "PDF",
+          "es": "PDF",
+          "pl": "PDF",
+          "uk": "PDF",
+          "zh-cn": "PDF"
+        },
+        "icon": "../eventlist.png",
+        "size": {
+          "width": 200,
+          "height": 100
+        }
+      }
+    ],
+    "supportedMessages": {}
+  },
+  "native": {
+    "maxLength": 100,
+    "dateFormat": "MMM Do, HH:mm:ss",
+    "relativeTime": 3600,
+    "defaultBooleanTextTrue": "",
+    "defaultBooleanTextFalse": "",
+    "defaultBooleanText": "",
+    "defaultBooleanColorTrue": "",
+    "defaultBooleanColorFalse": "",
+    "defaultBooleanIconTrue": "",
+    "defaultBooleanIconFalse": "",
+    "defaultNonBooleanText": "",
+    "defaultStringTexts": [],
+    "language": "",
+    "stateId": true,
+    "icons": true,
+    "duration": true,
+    "license": "",
+    "pdfButton": false,
+    "pdfSettings": {
+      "orientation": "portrait",
+      "enabledTime": true,
+      "enabledEvent": true,
+      "enabledValue": true,
+      "enabledDuration": true,
+      "widthTime": 105,
+      "widthEvent": 200,
+      "widthValue": 110,
+      "widthDuration": 100,
+      "textTime": "Time",
+      "textEvent": "Event",
+      "textValue": "Value",
+      "textDuration": "Duration",
+      "textColor": "#000000",
+      "paddingLeft": 60,
+      "paddingTopFirst": 120,
+      "paddingTop": 60,
+      "pageWidth": 510,
+      "pageHeight": 740,
+      "fontSize": 10,
+      "colorLineOdd": "#E8E8E8",
+      "colorLineEven": "#FFFFFF",
+      "enabledHeader": true,
+      "fontSizeHeader": 13,
+      "colorHeaderBackground": "#888888",
+      "colorHeader": "#FFFFFF",
+      "titleColor": "#000000",
+      "titleText": "Event list on {{YYYY MM DD H:mm:ss}}",
+      "titleFontSize": 18,
+      "lineHeight": 18,
+      "pageNumberOffsetX": 50,
+      "pageNumberOffsetY": 10,
+      "pageNumberFontSize": 10,
+      "pageNumberColor": "#000000",
+      "pageNumberEnabled": true,
+      "margins": {
+        "top": 30,
+        "bottom": 30,
+        "left": 30,
+        "right": 30
+      }
+    },
+    "defaultWhatsAppCMB": [],
+    "defaultTelegram": [],
+    "defaultPushover": [],
+    "deleteAlarmsByDisable": false,
+    "hornLevel": "alarm",
+    "journalLength": 1000,
+    "journalArchive": true,
+    "alarmClasses": [],
+    "flappingCount": 10,
+    "flappingInterval": 5,
+    "suppressDefault": 60
+  },
+  "objects": [
+    {
+      "_id": "_design/custom",
+      "language": "javascript",
+      "type": "design",
+      "views": {
+        "state": {
+          "map": "function(doc) { doc.type === 'state' && doc.common && doc.common.custom && emit(doc._id, doc.common.custom) }"
+        }
+      }
+    }
+  ],
+  "instanceObjects": [
+    {
+      "_id": "insert",
+      "common": {
+        "name": "Insert event into table",
+        "write": true,
+        "read": false,
+        "type": "json",
+        "desc": "Write following JSON object: {\"event\": \"My custom event\", \"ts\":1234455666, \"val\": \"optional value\"}"
+      },
+      "type": "state",
+      "native": {}
+    },
+    {
+      "_id": "delete",
+      "common": {
+        "name": "Delete event from table",
+        "write": true,
+        "read": false,
+        "type": "json",
+        "desc": "* - delete all, ID - delete events from list for specific object, timestamp - delete one event from list by timestamp (number or ISO string)"
+      },
+      "type": "state",
+      "native": {}
+    },
+    {
+      "_id": "triggerPDF",
+      "common": {
+        "name": "Generate PDF file",
+        "write": true,
+        "read": false,
+        "def": false,
+        "role": "button",
+        "type": "boolean"
+      },
+      "type": "state",
+      "native": {}
+    },
+    {
+      "_id": "alarm",
+      "common": {
+        "name": "Switch alarm state",
+        "write": true,
+        "read": true,
+        "type": "boolean",
+        "role": "switch",
+        "desc": "Toggle alarm state"
+      },
+      "type": "state",
+      "native": {}
+    },
+    {
+      "_id": "eventListRaw",
+      "common": {
+        "expert": true,
+        "name": "Raw events table",
+        "write": false,
+        "read": true,
+        "def": "[]",
+        "type": "json"
+      },
+      "type": "state",
+      "native": {}
+    },
+    {
+      "_id": "eventJSONList",
+      "common": {
+        "name": "Event JSON table",
+        "write": false,
+        "read": true,
+        "def": "[]",
+        "type": "json"
+      },
+      "type": "state",
+      "native": {}
+    },
+    {
+      "_id": "eventCount",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Number of entries in the event list",
+          "de": "Anzahl der Einträge in der Ereignisliste",
+          "ru": "Количество записей в списке событий"
+        },
+        "type": "number",
+        "role": "value",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "lastEvent",
+      "common": {
+        "name": "Last event"
+      },
+      "type": "channel",
+      "native": {}
+    },
+    {
+      "_id": "lastEvent.json",
+      "common": {
+        "name": "Last event as JSON",
+        "write": false,
+        "read": true,
+        "def": "{}",
+        "type": "json"
+      },
+      "type": "state",
+      "native": {}
+    },
+    {
+      "_id": "lastEvent.event",
+      "common": {
+        "name": "Last event text",
+        "write": false,
+        "read": true,
+        "def": "",
+        "type": "string"
+      },
+      "type": "state",
+      "native": {}
+    },
+    {
+      "_id": "lastEvent.ts",
+      "common": {
+        "name": "Last event time in ms",
+        "write": false,
+        "read": true,
+        "def": 0,
+        "role": "datetime",
+        "type": "number"
+      },
+      "type": "state",
+      "native": {}
+    },
+    {
+      "_id": "lastEvent.duration",
+      "common": {
+        "name": "Last event duration",
+        "write": false,
+        "read": true,
+        "def": 0,
+        "unit": "ms",
+        "role": "state",
+        "type": "number"
+      },
+      "type": "state",
+      "native": {}
+    },
+    {
+      "_id": "lastEvent.val",
+      "common": {
+        "name": "Last event value",
+        "write": false,
+        "read": true,
+        "role": "state",
+        "type": "mixed"
+      },
+      "type": "state",
+      "native": {}
+    },
+    {
+      "_id": "lastEvent.id",
+      "common": {
+        "name": "Last event state id",
+        "write": false,
+        "read": true,
+        "role": "state",
+        "def": "",
+        "type": "string"
+      },
+      "type": "state",
+      "native": {}
+    },
+    {
+      "_id": "messages",
+      "type": "channel",
+      "common": {
+        "name": {
+          "en": "Standing messages",
+          "de": "Anstehende Meldungen",
+          "ru": "Текущие сообщения"
+        }
+      },
+      "native": {}
+    },
+    {
+      "_id": "messages.list",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Standing messages as JSON",
+          "de": "Anstehende Meldungen als JSON",
+          "ru": "Текущие сообщения как JSON"
+        },
+        "type": "json",
+        "role": "json",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "messages.journal",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Alarm journal: one entry per alarm cycle",
+          "de": "Alarmjournal: ein Eintrag je Alarmzyklus",
+          "ru": "Журнал аварий: одна запись на цикл аварии"
+        },
+        "type": "string",
+        "role": "json",
+        "read": true,
+        "write": false,
+        "def": "[]"
+      },
+      "native": {}
+    },
+    {
+      "_id": "messages.raw",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Standing messages, raw",
+          "de": "Anstehende Meldungen, roh",
+          "ru": "Текущие сообщения, сырые"
+        },
+        "type": "json",
+        "role": "json",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "messages.count",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Number of standing messages",
+          "de": "Anzahl anstehender Meldungen",
+          "ru": "Количество текущих сообщений"
+        },
+        "type": "number",
+        "role": "value",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "messages.active",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Alarms whose condition is true right now",
+          "de": "Alarme, deren Bedingung gerade erfüllt ist",
+          "ru": "Аварии, условие которых выполняется сейчас"
+        },
+        "type": "number",
+        "role": "value",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "messages.countFatal",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Standing messages of level fatal",
+          "de": "Anstehende Meldungen der Stufe fatal",
+          "ru": "Текущие сообщения уровня fatal"
+        },
+        "type": "number",
+        "role": "value",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "messages.countAlarm",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Standing messages of level alarm",
+          "de": "Anstehende Meldungen der Stufe alarm",
+          "ru": "Текущие сообщения уровня alarm"
+        },
+        "type": "number",
+        "role": "value",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "messages.countWarning",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Standing messages of level warning",
+          "de": "Anstehende Meldungen der Stufe warning",
+          "ru": "Текущие сообщения уровня warning"
+        },
+        "type": "number",
+        "role": "value",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "messages.countInfo",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Standing messages of level info",
+          "de": "Anstehende Meldungen der Stufe info",
+          "ru": "Текущие сообщения уровня info"
+        },
+        "type": "number",
+        "role": "value",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "messages.unacknowledged",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Unacknowledged messages",
+          "de": "Unquittierte Meldungen",
+          "ru": "Неквитированные сообщения"
+        },
+        "type": "number",
+        "role": "value",
+        "read": true,
+        "write": false,
+        "def": 0
+      },
+      "native": {}
+    },
+    {
+      "_id": "messages.highest",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Highest standing level",
+          "de": "Höchste anstehende Stufe",
+          "ru": "Высший текущий уровень"
+        },
+        "type": "string",
+        "role": "value",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "messages.ack",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Acknowledge a message, a group or * for all",
+          "de": "Meldung, Gruppe quittieren oder * für alle",
+          "ru": "Квитировать сообщение, группу или * для всех"
+        },
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": true,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "messages.horn",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "An unacknowledged message stands",
+          "de": "Eine unquittierte Meldung steht an",
+          "ru": "Есть неквитированное сообщение"
+        },
+        "type": "boolean",
+        "role": "indicator.alarm",
+        "read": true,
+        "write": false,
+        "def": false
+      },
+      "native": {}
+    },
+    {
+      "_id": "messages.suppress",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Suppress a message or a group, as \"target:minutes\"",
+          "de": "Meldung oder Gruppe unterdrücken, als \"Ziel:Minuten\"",
+          "ru": "Подавить сообщение или группу, как \"цель:минуты\""
+        },
+        "type": "string",
+        "role": "text",
+        "read": true,
+        "write": true,
+        "def": ""
+      },
+      "native": {}
+    },
+    {
+      "_id": "messages.suppressed",
+      "type": "state",
+      "common": {
+        "name": {
+          "en": "Suppressed messages and groups as JSON",
+          "de": "Unterdrückte Meldungen und Gruppen als JSON",
+          "ru": "Подавленные сообщения и группы как JSON"
+        },
+        "type": "json",
+        "role": "json",
+        "read": true,
+        "write": false,
+        "def": ""
+      },
+      "native": {}
+    }
+  ]
 }
