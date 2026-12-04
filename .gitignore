@@ -15,3 +15,15 @@ admin/i18n/*/flat.txt
 www/i18n/flat.txt
 www/i18n/*/flat.txt
 iobroker_alarm_konzept.md
+
+# vite bundles and the builds they come from: their names change with every build, and the CI
+# builds them before it publishes to npm (`files` in package.json keeps them in the package)
+/admin/assets/
+/admin/custom/assets/
+/admin/dm-widgets/assets/
+/widgets/eventlist/assets/
+/www/assets/
+/src-admin/build/
+/src-widgets/build/
+/src-devices/build/
+/src-custom/build/

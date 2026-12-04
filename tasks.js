@@ -63,8 +63,13 @@ async function copyAllFiles() {
         fs.writeFileSync(`${__dirname}/www/index.html`, code);
     }
 }
-function copyI18n() {
+/**
+ * Copies what the backend reads next to its compiled code: its words, and the font of the PDF report
+ * (`build/lib/list2pdf.js` loads it from its own folder).
+ */
+function copyBackendFiles() {
     copyFiles(['src/i18n/**/*'], 'build/i18n/');
+    copyFiles(['src/lib/DejaVuSans.ttf'], 'build/lib/');
 }
 
 /**
@@ -190,7 +195,7 @@ async function main() {
     const onlyWebComponents = process.argv.includes('--wc');
     const all = !onlyAdmin && !onlyWidgets && !onlyDevices && !onlyCustom && !onlyWebComponents;
 
-    copyI18n();
+    copyBackendFiles();
 
     if (all || onlyAdmin) {
         await buildAdmin();
