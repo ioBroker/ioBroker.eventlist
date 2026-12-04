@@ -51,5 +51,6 @@
     "evl_tooltip_journal_archive": "Lee también los archivos mensuales del adaptador, para que el diario llegue más atrás que el estado",
     "evl_unacknowledged": "sin confirmar",
     "evl_unacknowledged_count": "%s sin confirmar",
-    "evl_value": "Valor"
+    "evl_value": "Valor",
+    "evl_warnings": "Advertencias"
 }

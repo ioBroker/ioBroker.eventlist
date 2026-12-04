@@ -51,5 +51,6 @@
     "evl_tooltip_journal_archive": "Czyta również pliki miesięczne adaptera, dzięki czemu dziennik sięga dalej wstecz niż stan",
     "evl_unacknowledged": "niepotwierdzone",
     "evl_unacknowledged_count": "%s niepotwierdzonych",
-    "evl_value": "Wartość"
+    "evl_value": "Wartość",
+    "evl_warnings": "Ostrzeżenia"
 }
