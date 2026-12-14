@@ -13,6 +13,7 @@ import {
     type GenericAppProps,
     type GenericAppSettings,
     type GenericAppState,
+    type IobTheme,
 } from '@iobroker/gui-components';
 
 import enLang from './i18n/en.json';
@@ -61,13 +62,19 @@ const styles: Record<string, CSSProperties> = {
 /** Where the two sections of the tab view remember whether they are open */
 const SECTION_KEY = 'eventlist.tabSections';
 
-const sxSelected = (theme: Theme): { color: string | undefined } => ({
-    color: theme.palette.mode === 'dark' ? undefined : '#FFF !important',
-});
+function isModernTheme(theme: Theme): boolean {
+    const name = (theme as IobTheme).name;
+    return name === 'modernLight' || name === 'modernDark';
+}
 
-const sxIndicator = (theme: Theme): { backgroundColor: string } => ({
-    backgroundColor: theme.palette.mode === 'dark' ? theme.palette.secondary.main : '#FFF',
-});
+// The modern themes have a white (paper) AppBar and color the active tab themselves.
+const sxSelected = (theme: Theme): { color?: string } =>
+    isModernTheme(theme) ? {} : { color: theme.palette.mode === 'dark' ? undefined : '#FFF !important' };
+
+const sxIndicator = (theme: Theme): { backgroundColor?: string } =>
+    isModernTheme(theme)
+        ? {}
+        : { backgroundColor: theme.palette.mode === 'dark' ? theme.palette.secondary.main : '#FFF' };
 
 type AppTab = 'options' | 'list' | 'messages' | 'journal' | 'classes' | 'pdf';
 const TABS: AppTab[] = ['options', 'list', 'messages', 'journal', 'classes', 'pdf'];
