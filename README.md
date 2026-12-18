@@ -511,6 +511,7 @@ The generated report will be stored for instance 0 in `eventlist/report.pdf`, bu
 ## Changelog
 ### **WORK IN PROGRESS**
 * (@GermanBluefox) The selected tab in the settings is visible again with the modern light theme of admin
+* (@GermanBluefox) Fixed: sendTo() did not reach the adapter because of an empty `supportedMessages` (#692)
 
 ### 3.1.0 (2026-12-04)
 * (@GermanBluefox) Added devices widget
