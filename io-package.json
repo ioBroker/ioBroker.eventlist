@@ -368,7 +368,9 @@
         }
       }
     ],
-    "supportedMessages": {}
+    "supportedMessages": {
+      "custom": true
+    }
   },
   "native": {
     "maxLength": 100,
