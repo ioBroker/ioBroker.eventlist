@@ -514,7 +514,7 @@ The generated report will be stored for instance 0 in `eventlist/report.pdf`, bu
 -->
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 3.2.0 (2026-12-20)
 * (@GermanBluefox) The selected tab in the settings is visible again with the modern light theme of admin
 * (@GermanBluefox) Fixed: sendTo() did not reach the adapter because of an empty `supportedMessages` (#692)
 * (@GermanBluefox) Fixed: the adapter crashed when single values of an enum state were disabled (#644)
@@ -577,10 +577,6 @@ The generated report will be stored for instance 0 in `eventlist/report.pdf`, bu
 
 ### 2.0.1 (2024-02-11)
 * (bluefox) Translated the duration
-
-### 2.0.0 (2023-10-12)
-* (bluefox) Caught errors by subscribe
-* (bluefox) Minimum node.js version is 16
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 

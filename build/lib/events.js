@@ -669,7 +669,7 @@ function isDurationUsed(settings, config) {
                 (settings.event || config.defaultNonBooleanText).includes('%d') ||
                     (settings.event || config.defaultNonBooleanText).includes('%g');
             if (!durationUsed) {
-                durationUsed = !!settings.states?.find(item => item.text.includes('%d') || item.text.includes('%g'));
+                durationUsed = !!settings.states?.find(item => item.text?.includes('%d') || item.text?.includes('%g'));
             }
         }
     }
@@ -702,7 +702,7 @@ function isOldValueUsed(settings, config) {
         }
         else {
             oldValueUsed = (settings.event || config.defaultNonBooleanText).includes('%o');
-            oldValueUsed = oldValueUsed || !!settings.states?.find(item => item.text.includes('%o'));
+            oldValueUsed = oldValueUsed || !!settings.states?.find(item => item.text?.includes('%o'));
         }
     }
     else {

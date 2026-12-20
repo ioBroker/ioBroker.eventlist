@@ -1,4 +1,8 @@
 # Older changes
+## 2.0.0 (2023-10-12)
+* (bluefox) Caught errors by subscribe
+* (bluefox) Minimum node.js version is 16
+
 ## 1.2.4 (2023-05-17)
 * (bluefox) Just the packages were updated
 

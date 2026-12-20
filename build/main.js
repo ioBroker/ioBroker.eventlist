@@ -520,8 +520,11 @@ class EventList extends adapter_core_1.Adapter {
             if (ev) {
                 const text = ev.event +
                     (ev.val !== undefined ? ` => ${ev.val.toString()}${this.#states[event.id].unit || ''}` : '');
-                this.log.debug(`Send to 'telegram.${instances.join(',')}' => ${text}`);
-                instances.forEach(num => this.sendTo(`telegram.${num}`, 'send', { text }));
+                const silent = this.#states[event.id].defaultMessengers
+                    ? !!this.config.defaultTelegramSilent
+                    : !!this.#states[event.id].telegramSilent;
+                this.log.debug(`Send to 'telegram.${instances.join(',')}'${silent ? ' (silent)' : ''} => ${text}`);
+                instances.forEach(num => this.sendTo(`telegram.${num}`, 'send', silent ? { text, disable_notification: true } : { text }));
             }
         }
         return Promise.resolve();
@@ -1194,6 +1197,10 @@ class EventList extends adapter_core_1.Adapter {
             }
             if (JSON.stringify(this.#states[id].telegram) !== JSON.stringify(settings.telegram)) {
                 this.#states[id].telegram = settings.telegram;
+                changed = true;
+            }
+            if (this.#states[id].telegramSilent !== settings.telegramSilent) {
+                this.#states[id].telegramSilent = settings.telegramSilent;
                 changed = true;
             }
             if (JSON.stringify(this.#states[id].pushover) !== JSON.stringify(settings.pushover)) {
