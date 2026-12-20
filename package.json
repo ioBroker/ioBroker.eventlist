@@ -34,7 +34,7 @@
     "@iobroker/testing": "^6.3.4",
     "@iobroker/types": "^7.2.5",
     "@iobroker/web-components": "^0.8.0",
-    "@tsconfig/node22": "^22.0.7",
+    "@tsconfig/node22": "^22.0.8",
     "@types/moment": "^2.13.0",
     "@types/node": "^22.20.7",
     "@types/pdfkit": "^0.17.7",
