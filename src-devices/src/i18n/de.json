@@ -51,5 +51,6 @@
     "evl_tooltip_journal_archive": "Liest auch die Monatsdateien des Adapters, damit das Journal weiter zurückreicht als der Zustand",
     "evl_unacknowledged": "unquittiert",
     "evl_unacknowledged_count": "%s unquittiert",
-    "evl_value": "Wert"
+    "evl_value": "Wert",
+    "evl_warnings": "Warnungen"
 }

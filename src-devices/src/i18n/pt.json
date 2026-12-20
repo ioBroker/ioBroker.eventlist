@@ -51,5 +51,6 @@
     "evl_tooltip_journal_archive": "Lê também os ficheiros mensais do adaptador, para que o diário vá mais atrás do que o estado",
     "evl_unacknowledged": "por confirmar",
     "evl_unacknowledged_count": "%s por confirmar",
-    "evl_value": "Valor"
+    "evl_value": "Valor",
+    "evl_warnings": "Avisos"
 }

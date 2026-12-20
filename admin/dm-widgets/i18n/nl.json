@@ -51,5 +51,6 @@
     "evl_tooltip_journal_archive": "Leest ook de maandbestanden van de adapter, zodat het journaal verder terugreikt dan de state",
     "evl_unacknowledged": "onbevestigd",
     "evl_unacknowledged_count": "%s onbevestigd",
-    "evl_value": "Waarde"
+    "evl_value": "Waarde",
+    "evl_warnings": "Waarschuwingen"
 }

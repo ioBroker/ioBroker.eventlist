@@ -51,5 +51,6 @@
     "evl_tooltip_journal_archive": "Читає також місячні файли адаптера, щоб журнал сягав далі, ніж стан",
     "evl_unacknowledged": "неквитовано",
     "evl_unacknowledged_count": "%s неквитовано",
-    "evl_value": "Значення"
+    "evl_value": "Значення",
+    "evl_warnings": "Попередження"
 }
