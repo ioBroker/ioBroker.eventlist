@@ -669,6 +669,25 @@ describe('events engine', () => {
             assert.equal(isOldValueUsed(settings, createConfig()), true);
         });
 
+        it('does not crash on disabled values without text (#644)', () => {
+            // This is how the GUI stores an enum state with disabled values
+            const settings: StateSettings = {
+                type: 'number',
+                states: [
+                    { val: '0', disabled: true },
+                    { val: '1', text: 'Fire alarm', color: 'rgba(255,0,0,1)' },
+                    { val: '2', disabled: true },
+                ],
+            };
+            const config = createConfig({ duration: false });
+            assert.equal(isDurationUsed(settings, config), false);
+            assert.equal(isOldValueUsed(settings, config), false);
+
+            settings.states!.push({ val: '3', text: 'was %d before, previous %o' });
+            assert.equal(isDurationUsed(settings, config), true);
+            assert.equal(isOldValueUsed(settings, config), true);
+        });
+
         it('detects %o in the text of the TRUE value of a boolean', () => {
             const settings: StateSettings = {
                 type: 'boolean',

@@ -16,6 +16,11 @@ on:
             - 'v?[0-9]+.[0-9]+.[0-9]+-**'
     pull_request: {}
 
+# Cancel previous PR/branch runs when a new commit is pushed
+concurrency:
+    group: ${{ github.ref }}
+    cancel-in-progress: true
+
 jobs:
     # Performs quick checks before the expensive test runs
     check-and-lint:
@@ -66,7 +71,7 @@ jobs:
 
         steps:
             - name: Checkout code
-              uses: actions/checkout@v5
+              uses: actions/checkout@v7
 
             - name: Use Node.js 24.x
               uses: actions/setup-node@v7
@@ -111,25 +116,26 @@ jobs:
                   body: ${{ steps.extract_release.outputs.BODY }}
 
             - name: Notify Sentry.io about the release for Node.js
+              # A problem with Sentry must not mark the release as failed: npm and the GitHub release are done already
+              continue-on-error: true
               run: |
-                  npm i -g @sentry/cli
                   export SENTRY_AUTH_TOKEN=${{ secrets.SENTRY_AUTH_TOKEN }}
                   export SENTRY_URL=https://sentry.iobroker.net
                   export SENTRY_ORG=iobroker
                   export SENTRY_PROJECT=iobroker-eventlist
                   export SENTRY_VERSION=iobroker.eventlist@${{ steps.extract_release.outputs.VERSION }}
-                  sentry-cli releases new $SENTRY_VERSION
-                  sentry-cli releases set-commits $SENTRY_VERSION --auto
-                  sentry-cli releases finalize $SENTRY_VERSION
+                  npx --yes @sentry/cli releases new $SENTRY_VERSION
+                  npx --yes @sentry/cli releases set-commits $SENTRY_VERSION --auto
+                  npx --yes @sentry/cli releases finalize $SENTRY_VERSION
 
             - name: Notify Sentry.io about the release for react
+              continue-on-error: true
               run: |
-                  npm i -g @sentry/cli
                   export SENTRY_AUTH_TOKEN=${{ secrets.SENTRY_AUTH_TOKEN }}
                   export SENTRY_URL=https://sentry.iobroker.net
                   export SENTRY_ORG=iobroker
                   export SENTRY_PROJECT=iobroker-eventlist-react
                   export SENTRY_VERSION=iobroker.eventlist-react@${{ steps.extract_release.outputs.VERSION }}
-                  sentry-cli releases new $SENTRY_VERSION
-                  sentry-cli releases set-commits $SENTRY_VERSION --auto
-                  sentry-cli releases finalize $SENTRY_VERSION
+                  npx --yes @sentry/cli releases new $SENTRY_VERSION
+                  npx --yes @sentry/cli releases set-commits $SENTRY_VERSION --auto
+                  npx --yes @sentry/cli releases finalize $SENTRY_VERSION

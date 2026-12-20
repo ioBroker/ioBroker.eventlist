@@ -517,7 +517,10 @@ The generated report will be stored for instance 0 in `eventlist/report.pdf`, bu
 ### **WORK IN PROGRESS**
 * (@GermanBluefox) The selected tab in the settings is visible again with the modern light theme of admin
 * (@GermanBluefox) Fixed: sendTo() did not reach the adapter because of an empty `supportedMessages` (#692)
+* (@GermanBluefox) Fixed: the adapter crashed when single values of an enum state were disabled (#644)
 * (@GermanBluefox) Added the option `Send telegram silently` to send Telegram messages without notification sound (#230)
+* (@GermanBluefox) Requires js-controller 6.0.11, admin 7.6.20 and Node.js 22.19.0 or newer
+* (@GermanBluefox) Updated packages
 
 ### 3.1.0 (2026-12-04)
 * (@GermanBluefox) Added devices widget

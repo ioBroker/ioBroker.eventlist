@@ -31,9 +31,10 @@ export interface StateSettings {
     pushover?: string[];
     states?: Array<{
         val: string;
-        text: string;
-        color: string;
-        icon: string;
+        /** Missing for a disabled value: the GUI stores only `{ val, disabled: true }` */
+        text?: string;
+        color?: string;
+        icon?: string;
         disabled?: boolean;
         /** Id of the alarm class this value raises */
         alarmClass?: string;
@@ -859,7 +860,7 @@ export function isDurationUsed(settings: StateSettings, config: EventListAdapter
                 (settings.event || config.defaultNonBooleanText).includes('%g');
 
             if (!durationUsed) {
-                durationUsed = !!settings.states?.find(item => item.text.includes('%d') || item.text.includes('%g'));
+                durationUsed = !!settings.states?.find(item => item.text?.includes('%d') || item.text?.includes('%g'));
             }
         }
     } else if (!durationUsed) {
@@ -896,7 +897,7 @@ export function isOldValueUsed(settings: StateSettings, config: EventListAdapter
             }
         } else {
             oldValueUsed = (settings.event || config.defaultNonBooleanText).includes('%o');
-            oldValueUsed = oldValueUsed || !!settings.states?.find(item => item.text.includes('%o'));
+            oldValueUsed = oldValueUsed || !!settings.states?.find(item => item.text?.includes('%o'));
         }
     } else {
         oldValueUsed = oldValueUsed || (settings.event || config.defaultNonBooleanText).includes('%o');
