@@ -39,7 +39,7 @@
     "@types/node": "^22.20.7",
     "@types/pdfkit": "^0.17.7",
     "axios": "^1.22.0",
-    "blockly": "^13.5.0",
+    "blockly": "^13.5.1",
     "esbuild": "^0.28.2",
     "ts-node": "^10.9.2",
     "typescript": "~6.0.3"
