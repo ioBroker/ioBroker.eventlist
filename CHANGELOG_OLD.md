@@ -1,4 +1,7 @@
 # Older changes
+## 2.0.1 (2024-02-11)
+* (bluefox) Translated the duration
+
 ## 2.0.0 (2023-10-12)
 * (bluefox) Caught errors by subscribe
 * (bluefox) Minimum node.js version is 16

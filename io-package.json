@@ -1,8 +1,21 @@
 {
   "common": {
     "name": "eventlist",
-    "version": "3.2.0",
+    "version": "3.2.1",
     "news": {
+      "3.2.1": {
+        "en": "Requires admin 8.0.1 or newer: older versions cannot load the settings of a state in the object browser",
+        "de": "Erfordert Admin 8.0.1 oder neuer: Ältere Versionen laden keine Status-Einstellungen im Objektbrowser",
+        "ru": "Требуется admin 8.0.1 или новее: старые версии не могут загружать настройки состояния в браузере объектов",
+        "pt": "Requer admin 8.0.1 ou superior: versões antigas não carregam um estado no navegador",
+        "nl": "Vereist admin 8.0.1 of nieuwer: oudere versies kunnen de instellingen van een staat niet laden in de objectbrowser",
+        "fr": "Nécessite admin 8.0.1 ou version ultérieure : les anciennes versions ne peuvent pas charger un état dans le navigateur",
+        "it": "Richiede admin 8.0.1 o successivo: le versioni precedenti non possono caricare uno stato",
+        "es": "Requiere admin 8.0.1 o posterior: las versiones antiguas no pueden cargar los ajustes de un estado en el navegador",
+        "pl": "Wymaga administratora 8.0.1 lub nowszego: starsze wersje nie mogą załadować ustawień stanu w przeglądarce obiektów",
+        "uk": "Потрібен admin 8.0.1 або новіше: старі версії не можуть завантажити налаштування стану в браузері об'єктів",
+        "zh-cn": "需要管理员 8.0.1 或更高版本：旧版本无法在对象浏览器中加载状态设置"
+      },
       "3.2.0": {
         "en": "The selected tab in the settings is visible again with the modern light theme of admin\nFixed: sendTo() did not reach the adapter because of an empty `supportedMessages` (#692)\nFixed: the adapter crashed when single values of an enum state were disabled (#644)\nAdded the option `Send telegram silently` to send Telegram messages without notification sound (#230)\nRequires js-controller 6.0.11, admin 7.6.20 and Node.js 22.19.0 or newer\nUpdated packages",
         "de": "Der gewählte Tab in den Einstellungen ist wieder sichtbar im Modern Light-Design von admin\nBehoben: sendTo () erreichte den Adapter wegen leerer `SupportedMessages` nicht (#692)\nBehoben: Der Adapter stürzte ab, wenn einzelne Werte deaktiviert wurden (#644)\nOption `Telegram still senden` hinzugefügt, um Telegram-Nachrichten ohne Ton zu senden (#230)\nBenötigt js-controller 6.0.11, admin 7.6.20 und Node.js 22.19.0 oder neuer\nNeue Pakete",
@@ -80,19 +93,6 @@
         "pl": "Chybać o błędy abonentów\nWersja minimalna jest 16",
         "uk": "Спіймані помилки за підписом\nМінімальний вузол.js версія 16",
         "zh-cn": "投机错误\nA. 最低限度不适用。"
-      },
-      "1.2.3": {
-        "en": "Corrected the edit of the event sources\nAdded possibility to use default texts for strings values like for booleans",
-        "de": "Korrektur der Bearbeitung der Ereignisquellen\nZusätzliche Möglichkeit, Standardtexte für Strings-Werte wie für Booleans zu verwenden",
-        "ru": "Исправлена редакция источников события\nДобавлена возможность использования текстов по умолчанию для значений строк, таких как для booleans",
-        "pt": "Corrigido a edição das fontes do evento\nAdicionado possibilidade de usar textos padrão para valores de strings como para booleans",
-        "nl": "Vertaling:\nToegevoegde mogelijkheid om defecte teksten te gebruiken voor touwwaarden zoals voor booleans",
-        "fr": "Correction de la modification des sources de l'événement\nAjout de la possibilité d'utiliser des textes par défaut pour des valeurs de chaîne comme pour les booleans",
-        "it": "Corretto la modifica delle fonti dell'evento\nAggiunta possibilità di utilizzare i testi predefiniti per i valori delle stringhe come per i booleans",
-        "es": "Corregido la edición de las fuentes del evento\nAñadido posibilidad de utilizar textos predeterminados para valores de cadenas como para booleanos",
-        "pl": "Wykwalifikowano edytację źródeł zdarzeń\nWstępna możliwość używania domyślnych tekstów dla wartości strun takich jak booleans",
-        "uk": "Виправлено редагування джерел події\nДодано можливість використовувати типові тексти для значень рядків, таких як booleans",
-        "zh-cn": "修改活动来源的特性\n增加使用与假释等一系列价值观的违约案文的可能性"
       }
     },
     "titleLang": {

@@ -514,7 +514,7 @@ The generated report will be stored for instance 0 in `eventlist/report.pdf`, bu
 -->
 
 ## Changelog
-### **WORK IN PROGRESS**
+### 3.2.1 (2026-12-21)
 * (@GermanBluefox) Requires admin 8.0.1 or newer: older versions cannot load the settings of a state in the object browser
 
 ### 3.2.0 (2026-12-20)
@@ -577,9 +577,6 @@ The generated report will be stored for instance 0 in `eventlist/report.pdf`, bu
 * (maeb3) Correction for handover of a message to pushover
 * (bluefox) The packages were updated
 * (bluefox) GUI migrated to vite
-
-### 2.0.1 (2024-02-11)
-* (bluefox) Translated the duration
 
 [Older changelogs can be found there](CHANGELOG_OLD.md)
 
