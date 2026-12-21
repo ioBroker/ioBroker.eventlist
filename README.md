@@ -514,6 +514,9 @@ The generated report will be stored for instance 0 in `eventlist/report.pdf`, bu
 -->
 
 ## Changelog
+### **WORK IN PROGRESS**
+* (@GermanBluefox) Requires admin 8.0.1 or newer: older versions cannot load the settings of a state in the object browser
+
 ### 3.2.0 (2026-12-20)
 * (@GermanBluefox) The selected tab in the settings is visible again with the modern light theme of admin
 * (@GermanBluefox) Fixed: sendTo() did not reach the adapter because of an empty `supportedMessages` (#692)
