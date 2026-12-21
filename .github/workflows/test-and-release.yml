@@ -115,24 +115,44 @@ jobs:
                   prerelease: ${{ contains(steps.extract_release.outputs.VERSION, '-') }}
                   body: ${{ steps.extract_release.outputs.BODY }}
 
-            - name: Notify Sentry.io about the release for Node.js
-              run: |
-                  export SENTRY_AUTH_TOKEN=${{ secrets.SENTRY_AUTH_TOKEN }}
-                  export SENTRY_URL=https://sentry.iobroker.net
-                  export SENTRY_ORG=iobroker
-                  export SENTRY_PROJECT=iobroker-eventlist
-                  export SENTRY_VERSION=iobroker.eventlist@${{ steps.extract_release.outputs.VERSION }}
-                  npx --yes @sentry/cli@4 releases new $SENTRY_VERSION
-                  npx --yes @sentry/cli@4 releases set-commits $SENTRY_VERSION --auto || echo "::warning::Sentry could not assign the commits to the release"
-                  npx --yes @sentry/cli@4 releases finalize $SENTRY_VERSION
+    # Announces the release to Sentry. It is an own job, so that an unreachable Sentry server does not mark
+    # the deploy as failed, and so that it can be started again alone: npm refuses an already published version
+    sentry:
+        needs: [deploy]
 
-            - name: Notify Sentry.io about the release for react
+        runs-on: ubuntu-latest
+
+        permissions:
+            contents: read
+
+        strategy:
+            # One project must not cancel the other one
+            fail-fast: false
+            matrix:
+                include:
+                    - project: iobroker-eventlist
+                      prefix: iobroker.eventlist
+                    - project: iobroker-eventlist-react
+                      prefix: iobroker.eventlist-react
+
+        steps:
+            - name: Checkout code
+              uses: actions/checkout@v7
+
+            - name: Use Node.js 24.x
+              uses: actions/setup-node@v7
+              with:
+                  node-version: 24.x
+
+            - name: Notify Sentry.io about the release
+              env:
+                  SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
+                  SENTRY_URL: https://sentry.iobroker.net
+                  SENTRY_ORG: iobroker
+                  SENTRY_PROJECT: ${{ matrix.project }}
+                  SENTRY_PREFIX: ${{ matrix.prefix }}
               run: |
-                  export SENTRY_AUTH_TOKEN=${{ secrets.SENTRY_AUTH_TOKEN }}
-                  export SENTRY_URL=https://sentry.iobroker.net
-                  export SENTRY_ORG=iobroker
-                  export SENTRY_PROJECT=iobroker-eventlist-react
-                  export SENTRY_VERSION=iobroker.eventlist-react@${{ steps.extract_release.outputs.VERSION }}
-                  npx --yes @sentry/cli@4 releases new $SENTRY_VERSION
-                  npx --yes @sentry/cli@4 releases set-commits $SENTRY_VERSION --auto || echo "::warning::Sentry could not assign the commits to the release"
-                  npx --yes @sentry/cli@4 releases finalize $SENTRY_VERSION
+                  SENTRY_VERSION="$SENTRY_PREFIX@${GITHUB_REF_NAME#v}"
+                  npx --yes @sentry/cli@4 releases new "$SENTRY_VERSION"
+                  npx --yes @sentry/cli@4 releases set-commits "$SENTRY_VERSION" --auto || echo "::warning::Sentry could not assign the commits to the release"
+                  npx --yes @sentry/cli@4 releases finalize "$SENTRY_VERSION"
